@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/Free-Build", "destination": "/free-build.html", "permanent": true }
+  ]
+}

@@ -1,0 +1,4 @@
+# Internal files that should not be served on mincac.com
+*.md
+Free-Build
+lead-agent/

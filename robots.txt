@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# /audit stays crawlable on purpose. It carries a noindex tag,
+# and Google can only see that tag if it is allowed to crawl the page.
+
+Sitemap: https://mincac.com/sitemap.xml
