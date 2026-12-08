@@ -17,6 +17,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="64x64" href="/img/favicon-64.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<script
+  defer
+  data-website-id="dfid_ii9HqTku0iLyxV9mhMt9C"
+  data-domain="mincac.com"
+  src="https://datafa.st/js/script.js">
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -154,7 +160,72 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 
 @media (max-width: 560px) { .hero-ctas { flex-direction: column; align-items: center; } }
 
+
+/* Services dropdown: single column */
+.nav-dropdown-panel.svc-panel { grid-template-columns: 1fr; width: 280px; }
+@media (max-width: 860px) { .nav-dropdown-panel.svc-panel { width: 100%; } }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://mincac.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Financial Services",
+     "item": "https://mincac.com/industries/financial-services.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do you handle data security and compliance requirements?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every system we build respects your existing access controls and compliance requirements, scoped explicitly with you before any build starts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can this integrate with our existing core banking or portfolio systems?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, we build integrations against the systems you already run."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will this replace our compliance officers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, it handles the repeatable assembly and matching so your team focuses on judgment calls and exceptions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does a typical build take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most reconciliation or reporting automations are live in two to four weeks once we've scoped your systems."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -183,6 +254,16 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
     </button>
     <ul class="nav-links" id="navLinks">
       <li><a href="/#work">Work</a></li>
+      <li class="has-dropdown" id="servicesDropdown">
+        <span class="dropdown-trigger">Services <svg class="icon chevron" style="width:11px;height:11px;"><use href="#i-arrow" style="transform:rotate(90deg);transform-origin:center"/></svg></span>
+        <div class="nav-dropdown-panel svc-panel">
+          <a href="/services/repetitive-task-automation.html">Repetitive Task Automation</a>
+          <a href="/services/data-entry-automation.html">Data Entry Automation</a>
+          <a href="/services/reporting-automation.html">Reporting Automation</a>
+          <a href="/services/n8n-make-zapier-experts.html">n8n, Make &amp; Zapier Experts</a>
+          <a href="/services/">All Services</a>
+        </div>
+      </li>
       <li class="has-dropdown" id="industriesDropdown">
         <span class="dropdown-trigger">Industries <svg class="icon chevron" style="width:11px;height:11px;"><use href="#i-arrow" style="transform:rotate(90deg);transform-origin:center"/></svg></span>
         <div class="nav-dropdown-panel">
@@ -328,6 +409,7 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
     <div class="footer-inner">
       <a href="/"><img src="/img/mincac-logo.webp" width="284" height="192" alt="MinCac" class="footer-logo"></a>
       <ul class="footer-links">
+        <li><a href="/services/">Services</a></li>
         <li><a href="mailto:hello@mincac.com">hello@mincac.com</a></li>
         <li><a href="https://linkedin.com/company/mincac" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://calendly.com/tahaiftikhar1991/30min" target="_blank" rel="noopener">Book a Call</a></li>
@@ -354,11 +436,17 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 })();
 
 (function(){
-  var item = document.getElementById('industriesDropdown');
-  if (!item) return;
-  var trigger = item.querySelector('.dropdown-trigger');
-  trigger.addEventListener('click', function(e){ e.stopPropagation(); item.classList.toggle('open'); });
-  document.addEventListener('click', function(){ item.classList.remove('open'); });
+  var items = document.querySelectorAll('.has-dropdown');
+  items.forEach(function(item){
+    var trigger = item.querySelector('.dropdown-trigger');
+    if (!trigger) return;
+    trigger.addEventListener('click', function(e){
+      e.stopPropagation();
+      items.forEach(function(o){ if (o !== item) o.classList.remove('open'); });
+      item.classList.toggle('open');
+    });
+  });
+  document.addEventListener('click', function(){ items.forEach(function(i){ i.classList.remove('open'); }); });
 })();
 
 var mobileToggle = document.getElementById('mobileToggle');

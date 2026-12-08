@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MinCac: AI Automation Agency | Agents That Work 24/7</title>
-<meta name="description" content="MinCac is an AI automation agency building agents and workflows that run 24/7: lead gen, follow-ups, and ops on autopilot. Live in 5 to 7 days.">
+<title>MinCac: AI Automation Agency for Repetitive Manual Work</title>
+<meta name="description" content="MinCac automates repetitive manual work like data entry, reports and follow-ups. Workflows built in n8n, Make or Zapier, live in 5 to 7 days.">
 <link rel="canonical" href="https://mincac.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MinCac">
-<meta property="og:title" content="MinCac: AI Automation Agency | Agents That Work 24/7">
-<meta property="og:description" content="MinCac is an AI automation agency building agents and workflows that run 24/7: lead gen, follow-ups, and ops on autopilot. Live in 5 to 7 days.">
+<meta property="og:title" content="MinCac: AI Automation Agency for Repetitive Manual Work">
+<meta property="og:description" content="MinCac automates repetitive manual work like data entry, reports and follow-ups. Workflows built in n8n, Make or Zapier, live in 5 to 7 days.">
 <meta property="og:url" content="https://mincac.com/">
 <meta property="og:image" content="https://mincac.com/img/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -428,7 +428,93 @@ body {
   .ai-fab { bottom: 18px; right: 18px; padding: 12px 18px; }
   .chat-panel { bottom: 0; right: 0; left: 0; width: 100%; height: 85vh; border-radius: 20px 20px 0 0; }
 }
+
+/* Services dropdown: single column */
+.nav-dropdown-panel.svc-panel { grid-template-columns: 1fr; width: 280px; }
+@media (max-width: 860px) { .nav-dropdown-panel.svc-panel { width: 100%; } }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://mincac.com/#organization",
+   "name": "MinCac",
+   "url": "https://mincac.com/",
+   "logo": "https://mincac.com/img/mincac-logo.webp",
+   "image": "https://mincac.com/img/og-image.png",
+   "email": "hello@mincac.com",
+   "description": "MinCac automates repetitive manual work like data entry, reports and follow-ups. Workflows built in n8n, Make or Zapier, live in 5 to 7 days.",
+   "founder": {
+    "@type": "Person",
+    "name": "Taha Iftikhar"
+   },
+   "sameAs": [
+    "https://linkedin.com/company/mincac"
+   ],
+   "knowsAbout": [
+    "Workflow automation",
+    "Business process automation",
+    "Data entry automation",
+    "Reporting automation",
+    "AI agents",
+    "n8n",
+    "Make",
+    "Zapier",
+    "Power BI"
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Automation services",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Repetitive Task Automation",
+       "url": "https://mincac.com/services/repetitive-task-automation.html"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Data Entry Automation",
+       "url": "https://mincac.com/services/data-entry-automation.html"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Reporting Automation",
+       "url": "https://mincac.com/services/reporting-automation.html"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "n8n, Make & Zapier Experts",
+       "url": "https://mincac.com/services/n8n-make-zapier-experts.html"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://mincac.com/#website",
+   "url": "https://mincac.com/",
+   "name": "MinCac",
+   "publisher": {
+    "@id": "https://mincac.com/#organization"
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -477,6 +563,16 @@ body {
     </button>
     <ul class="nav-links" id="navLinks">
       <li><a href="#work">Work</a></li>
+      <li class="has-dropdown" id="servicesDropdown">
+        <span class="dropdown-trigger">Services <svg class="icon chevron" style="width:11px;height:11px;"><use href="#i-arrow" style="transform:rotate(90deg);transform-origin:center"/></svg></span>
+        <div class="nav-dropdown-panel svc-panel">
+          <a href="/services/repetitive-task-automation.html">Repetitive Task Automation</a>
+          <a href="/services/data-entry-automation.html">Data Entry Automation</a>
+          <a href="/services/reporting-automation.html">Reporting Automation</a>
+          <a href="/services/n8n-make-zapier-experts.html">n8n, Make &amp; Zapier Experts</a>
+          <a href="/services/">All Services</a>
+        </div>
+      </li>
       <li class="has-dropdown" id="industriesDropdown">
         <span class="dropdown-trigger">Industries <svg class="icon chevron" style="width:11px;height:11px;"><use href="#i-arrow" style="transform:rotate(90deg);transform-origin:center"/></svg></span>
         <div class="nav-dropdown-panel">
@@ -911,6 +1007,7 @@ body {
     <div class="footer-inner">
       <img src="/img/mincac-logo.webp" width="284" height="192" alt="MinCac" class="footer-logo">
       <ul class="footer-links">
+        <li><a href="/services/">Services</a></li>
         <li><a href="mailto:hello@mincac.com">hello@mincac.com</a></li>
         <li><a href="https://linkedin.com/company/mincac" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://calendly.com/tahaiftikhar1991/30min" target="_blank" rel="noopener">Book a Call</a></li>
@@ -954,14 +1051,17 @@ body {
 
 // ===== Industries nav dropdown (click-toggle for touch devices, hover already works via CSS) =====
 (function(){
-  var item = document.getElementById('industriesDropdown');
-  if (!item) return;
-  var trigger = item.querySelector('.dropdown-trigger');
-  trigger.addEventListener('click', function(e){
-    e.stopPropagation();
-    item.classList.toggle('open');
+  var items = document.querySelectorAll('.has-dropdown');
+  items.forEach(function(item){
+    var trigger = item.querySelector('.dropdown-trigger');
+    if (!trigger) return;
+    trigger.addEventListener('click', function(e){
+      e.stopPropagation();
+      items.forEach(function(o){ if (o !== item) o.classList.remove('open'); });
+      item.classList.toggle('open');
+    });
   });
-  document.addEventListener('click', function(){ item.classList.remove('open'); });
+  document.addEventListener('click', function(){ items.forEach(function(i){ i.classList.remove('open'); }); });
 })();
 
 // ===== Mobile menu =====
