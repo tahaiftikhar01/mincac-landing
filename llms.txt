@@ -1,0 +1,49 @@
+# MinCac
+
+> MinCac is a small automation agency in Lahore, Pakistan, founded in 2024 by Taha Iftikhar. It works remotely with small and mid-sized teams in the US and Europe. MinCac automates repetitive manual work such as data entry, follow-ups, reporting and handoffs between tools, building the workflows in n8n, Make or Zapier. Most single workflows go live within a week, at a fixed price agreed before work starts.
+
+Key facts:
+
+- Website: https://mincac.com
+- Contact: hello@mincac.com
+- Book a 30-minute call: https://calendly.com/tahaiftikhar1991/30min
+- LinkedIn: https://www.linkedin.com/company/mincac
+- Team size: 2 to 9 people
+- Hourly rate: $25 to $49
+- Tools: n8n, Make, Zapier, HubSpot, GoHighLevel, Clay, Airtable, Google Sheets, Power BI, Looker Studio, Tableau
+
+Past work:
+
+- A LinkedIn to HubSpot pipeline built with HeyReach, Clay and n8n that removed 14 hours a week of manual data entry for a B2B sales team.
+- An Instagram DM auto-responder built with n8n and ManyChat that saved 8 hours a week.
+- A Shopify and Meta Ads profit dashboard for Propora, a Swiss e-commerce brand, built in Make, Google Sheets and Looker Studio.
+- Before MinCac, the founder built 30+ Power BI dashboards at DM Clinical Research that removed about 80% of manual reporting work.
+
+## Services
+
+- [Automation services overview](https://mincac.com/services/): All MinCac services for small businesses.
+- [n8n automation agency](https://mincac.com/services/n8n-make-zapier-experts.html): Building, fixing and maintaining workflows in n8n, Make and Zapier, and choosing the right tool.
+- [Repetitive task automation](https://mincac.com/services/repetitive-task-automation.html): Automating the daily copy-paste work, follow-ups and weekly reports a team does by hand.
+- [Data entry automation](https://mincac.com/services/data-entry-automation.html): Moving data from emails, PDFs, forms and spreadsheets into a CRM, Google Sheets or accounting tool, with checks built in.
+- [Reporting automation](https://mincac.com/services/reporting-automation.html): Live dashboards in Power BI, Looker Studio or Google Sheets fed straight from the tools a business already uses.
+
+## Industries
+
+- [B2B SaaS](https://mincac.com/industries/b2b-saas.html)
+- [Clinics](https://mincac.com/industries/clinics.html)
+- [Construction and engineering](https://mincac.com/industries/construction.html)
+- [Consultants](https://mincac.com/industries/consultants.html)
+- [Distribution and logistics](https://mincac.com/industries/distribution-logistics.html)
+- [E-commerce](https://mincac.com/industries/e-commerce.html)
+- [Field services](https://mincac.com/industries/field-services.html)
+- [Financial services](https://mincac.com/industries/financial-services.html)
+- [Law firms](https://mincac.com/industries/law-firms.html)
+- [Manufacturing](https://mincac.com/industries/manufacturing.html)
+- [Marketing agencies](https://mincac.com/industries/marketing-agencies.html)
+- [PE portfolio companies](https://mincac.com/industries/pe-portfolio.html)
+- [Real estate](https://mincac.com/industries/real-estate.html)
+
+## Optional
+
+- [Free automation build](https://mincac.com/free-build.html): MinCac automates one manual process for free to show how it works.
+- [Automation ROI scorecard](https://mincac.com/scorecard.html): A 60-second calculator for what manual work costs a business each year.
