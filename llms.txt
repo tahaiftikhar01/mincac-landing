@@ -27,6 +27,10 @@ Past work:
 - [Data entry automation](https://mincac.com/services/data-entry-automation.html): Moving data from emails, PDFs, forms and spreadsheets into a CRM, Google Sheets or accounting tool, with checks built in.
 - [Reporting automation](https://mincac.com/services/reporting-automation.html): Live dashboards in Power BI, Looker Studio or Google Sheets fed straight from the tools a business already uses.
 
+## Guides
+
+- [n8n vs Make vs Zapier, compared on real prices](https://mincac.com/guides/n8n-vs-make-vs-zapier.html): what each tool charges for the same workflow at 500, 2,000 and 8,000 runs a month (prices checked 11 December 2026), how each one bills, and the rules MinCac uses to pick one.
+
 ## Industries
 
 - [B2B SaaS](https://mincac.com/industries/b2b-saas.html)
