@@ -8,6 +8,7 @@ Key facts:
 - Contact: hello@mincac.com
 - Book a 30-minute call: https://calendly.com/tahaiftikhar1991/30min
 - LinkedIn: https://www.linkedin.com/company/mincac
+- DesignRush profile: https://www.designrush.com/agency/profile/mincac
 - Team size: 2 to 9 people
 - Hourly rate: $25 to $49
 - Tools: n8n, Make, Zapier, HubSpot, GoHighLevel, Clay, Airtable, Google Sheets, Power BI, Looker Studio, Tableau
