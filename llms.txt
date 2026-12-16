@@ -34,19 +34,21 @@ Past work:
 
 ## Industries
 
-- [B2B SaaS](https://mincac.com/industries/b2b-saas.html)
-- [Clinics](https://mincac.com/industries/clinics.html)
-- [Construction and engineering](https://mincac.com/industries/construction.html)
-- [Consultants](https://mincac.com/industries/consultants.html)
-- [Distribution and logistics](https://mincac.com/industries/distribution-logistics.html)
-- [E-commerce](https://mincac.com/industries/e-commerce.html)
-- [Field services](https://mincac.com/industries/field-services.html)
-- [Financial services](https://mincac.com/industries/financial-services.html)
-- [Law firms](https://mincac.com/industries/law-firms.html)
-- [Manufacturing](https://mincac.com/industries/manufacturing.html)
-- [Marketing agencies](https://mincac.com/industries/marketing-agencies.html)
-- [PE portfolio companies](https://mincac.com/industries/pe-portfolio.html)
-- [Real estate](https://mincac.com/industries/real-estate.html)
+- [All industries](https://mincac.com/industries/): Hub page with the first workflow each industry usually builds.
+- [Law firms](https://mincac.com/industries/law-firms.html): Intake replies in minutes, consult booking, conflict check prep, Clio and MyCase updates.
+- [Roofing companies](https://mincac.com/industries/roofing.html): Speed-to-lead replies, AI receptionist for missed calls, inspection booking, estimate follow-up.
+- [HVAC and field services](https://mincac.com/industries/field-services.html): Missed-call text-back, AI receptionist, booking into ServiceTitan, Housecall Pro or Jobber.
+- [Clinics and dental practices](https://mincac.com/industries/clinics.html): Digital intake, reminders, recall and balance follow-up, planned around HIPAA.
+- [Construction companies](https://mincac.com/industries/construction.html): Bid tracking, daily reports from voice notes, subcontractor compliance, job costing.
+- [Real estate agents and teams](https://mincac.com/industries/real-estate.html): Instant replies to portal leads, AI qualification, showings, transaction deadlines.
+- [E-commerce and Shopify brands](https://mincac.com/industries/e-commerce.html): Daily profit and ROAS dashboards, order and inventory sync, AI support triage.
+- [Marketing agencies](https://mincac.com/industries/marketing-agencies.html): Automated client reports with AI summaries, onboarding, lead follow-up.
+- [B2B SaaS](https://mincac.com/industries/b2b-saas.html): Usage-based onboarding, product data in the CRM, churn alerts, revenue reporting.
+- [Consulting firms](https://mincac.com/industries/consultants.html): Proposal drafts from call notes, onboarding on signature, invoicing from tracked time.
+- [Accounting firms and financial advisors](https://mincac.com/industries/financial-services.html): Document collection, AI filing, onboarding, reconciliation prep.
+- [Manufacturing](https://mincac.com/industries/manufacturing.html): Manufacturing reporting automation, AI purchase order entry, quality logs.
+- [Distribution, 3PL and freight](https://mincac.com/industries/distribution-logistics.html): Order entry from email and PDF, tracking updates, POD-to-invoice.
+- [PE portfolio companies](https://mincac.com/industries/pe-portfolio.html): Portfolio reporting automation, KPI mapping, variance checks.
 
 ## Optional
 

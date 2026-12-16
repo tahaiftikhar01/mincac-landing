@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Automation for Real Estate | MinCac</title>
-<meta name="description" content="MinCac builds AI systems for real estate brokerages: lead routing, AI response agents, and pipeline dashboards. Software only.">
+<title>AI Automation for Real Estate Agents &amp; Teams | MinCac</title>
+<meta name="description" content="MinCac builds AI automation for real estate agents, teams and property managers. Leads get a reply in minutes and showings book themselves.">
 <link rel="canonical" href="https://mincac.com/industries/real-estate.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MinCac">
-<meta property="og:title" content="AI Automation for Real Estate | MinCac">
-<meta property="og:description" content="MinCac builds AI systems for real estate brokerages: lead routing, AI response agents, and pipeline dashboards. Software only.">
+<meta property="og:title" content="AI Automation for Real Estate Agents &amp; Teams | MinCac">
+<meta property="og:description" content="MinCac builds AI automation for real estate agents, teams and property managers. Leads get a reply in minutes and showings book themselves.">
 <meta property="og:url" content="https://mincac.com/industries/real-estate.html">
 <meta property="og:image" content="https://mincac.com/img/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -164,11 +164,98 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 /* Services dropdown: single column */
 .nav-dropdown-panel.svc-panel { grid-template-columns: 1fr; width: 280px; }
 @media (max-width: 860px) { .nav-dropdown-panel.svc-panel { width: 100%; } }
+
+.section.alt { background: var(--bg-primary); }
+.svc-crumbs { font-family: var(--font-mono); font-size: 11.5px; color: var(--hero-text-muted); margin-bottom: 20px; }
+.svc-crumbs a { color: var(--hero-text-secondary); text-decoration: none; }
+.svc-crumbs a:hover { color: var(--hero-text-primary); }
+.svc-crumbs .sep { margin: 0 8px; }
+.ind-cap-card h3 { font-family: var(--font-heading); font-size: 17px; font-weight: 600; margin-bottom: 10px; }
+.ind-cap-card p a, .svc-proof-list a, .ind-faq p a { color: var(--purple); text-decoration: underline; text-underline-offset: 3px; }
+a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
+.svc-hub-grid { grid-template-columns: repeat(2, 1fr); }
+.svc-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; color: var(--purple); font-size: 13.5px; font-weight: 600; }
+.svc-more .icon { width: 14px; height: 14px; }
+.btn-outline { display: inline-flex; align-items: center; gap: 10px; padding: 18px 36px; background: transparent; border: 1px solid var(--border); border-radius: 100px; color: var(--text-primary); font-size: 16px; text-decoration: none; transition: border-color 0.3s; }
+.btn-outline:hover { border-color: var(--border-hover); }
+.svc-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 44px; }
+.svc-step { padding: 30px 26px; border: 1px solid var(--border); border-radius: 18px; background: var(--bg-card); }
+.svc-step-num { font-family: var(--font-mono); font-size: 12px; letter-spacing: 2px; color: var(--teal-ink); display: block; margin-bottom: 14px; }
+.svc-step h3 { font-family: var(--font-heading); font-size: 17px; font-weight: 600; margin-bottom: 10px; }
+.svc-step p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.65; }
+.svc-proof-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 44px; align-items: center; margin-top: 44px; }
+.svc-proof-img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--border); }
+.svc-proof-list { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+.svc-proof-list li { padding: 22px 24px; background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--teal); border-radius: 14px; font-size: 14.5px; line-height: 1.75; color: var(--text-secondary); }
+.svc-sub-label { display: block; text-align: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); margin-top: 52px; }
+.svc-tools { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }
+.svc-tools li { padding: 8px 16px; border: 1px solid var(--border); border-radius: 100px; background: var(--bg-card); font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary); }
+.svc-table-wrap { max-width: 920px; margin: 44px auto 0; overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; }
+.svc-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; }
+.svc-table th, .svc-table td { padding: 16px 18px; text-align: left; vertical-align: top; line-height: 1.55; border-bottom: 1px solid var(--border); }
+.svc-table thead th { font-family: var(--font-heading); font-size: 15px; background: var(--bg-card); }
+.svc-table tbody th { width: 20%; font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); }
+.svc-table td { color: var(--text-secondary); }
+.svc-table tbody tr:last-child th, .svc-table tbody tr:last-child td { border-bottom: none; }
+.svc-table-note { max-width: 920px; margin: 14px auto 0; text-align: center; font-size: 12.5px; color: var(--text-muted); }
+.svc-related { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 18px; }
+.svc-related a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 20px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg-card); color: var(--text-primary); text-decoration: none; font-size: 14.5px; font-weight: 500; transition: border-color 0.2s; }
+.svc-related a:hover { border-color: var(--border-hover); }
+.svc-related .icon { width: 16px; height: 16px; color: var(--purple); }
+@media (max-width: 900px) { .svc-proof-grid { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .svc-steps, .svc-hub-grid { grid-template-columns: 1fr; } }
+
+/* Industry pages */
+.ind-updated { display: block; margin-top: 22px; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 1px; color: var(--text-muted); }
+.svc-steps.four { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 860px) { .svc-steps.four { grid-template-columns: 1fr; } }
+.ind-rules { max-width: 760px; margin: 36px auto 0; }
+.ind-rules p { font-size: 15.5px; line-height: 1.8; color: var(--text-secondary); margin-top: 16px; }
+.ind-rules p:first-child { margin-top: 0; }
+.ind-rules a, .svc-table a, .hero-sub a { color: var(--teal-ink); text-decoration: underline; text-underline-offset: 3px; }
+.ind-cap-card h3 a { color: inherit; text-decoration: none; }
+.ind-cap-card h3 a:hover { color: var(--teal-ink); }
+.ind-card-more { display: inline-block; margin-top: 12px; font-size: 13px; color: var(--teal-ink); text-decoration: none; }
 </style>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://mincac.com/industries/real-estate.html#webpage",
+   "url": "https://mincac.com/industries/real-estate.html",
+   "name": "AI Automation for Real Estate Agents & Teams | MinCac",
+   "description": "MinCac builds AI automation for real estate agents, teams and property managers. Leads get a reply in minutes and showings book themselves.",
+   "dateModified": "2026-12-16",
+   "about": {
+    "@id": "https://mincac.com/industries/real-estate.html#service"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://mincac.com/#organization",
+    "name": "MinCac",
+    "url": "https://mincac.com/"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://mincac.com/industries/real-estate.html#service",
+   "name": "AI automation for real estate agents and teams",
+   "serviceType": "AI automation",
+   "url": "https://mincac.com/industries/real-estate.html",
+   "description": "MinCac builds AI automation for real estate agents, teams, brokerages and property managers. Portal and website leads get a reply within minutes, showings and calls get booked, every lead is tagged and followed up in your CRM, and contract deadlines no longer depend on memory. We connect Follow Up Boss, kvCORE, Lofty, Gmail and your other tools with n8n, Make or Zapier. Every project has a fixed price, and most single workflows go live in about a week.",
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://mincac.com/#organization",
+    "name": "MinCac",
+    "url": "https://mincac.com/"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Real estate agents, teams, brokerages and property managers"
+   }
+  },
   {
    "@type": "BreadcrumbList",
    "itemListElement": [
@@ -181,6 +268,12 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
     {
      "@type": "ListItem",
      "position": 2,
+     "name": "Industries",
+     "item": "https://mincac.com/industries/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
      "name": "Real Estate",
      "item": "https://mincac.com/industries/real-estate.html"
     }
@@ -191,34 +284,50 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Can this integrate with our existing CRM and lead sources?",
+     "name": "How much does AI automation cost for a real estate agent or team?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, we build on top of the CRM and lead sources you already use, whether that's a major platform or something custom."
+      "text": "Each project has a fixed price, quoted after a 30-minute call and before any work starts. The price depends on how many tools are connected and how many steps need a person to review them. You also pay for the automation platform itself, and our n8n, Make and Zapier price guide shows what those plans cost."
      }
     },
     {
      "@type": "Question",
-     "name": "Will an AI agent replace our agents?",
+     "name": "Does this work with Follow Up Boss?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No, it handles the instant first response and qualification, your agents close the deal."
+      "text": "Yes. Follow Up Boss has an open API and a Zapier app, so leads, tags, notes and tasks can all be updated automatically. We also work with kvCORE, Lofty and other real estate CRMs."
      }
     },
     {
      "@type": "Question",
-     "name": "Can response messaging be customized per listing or campaign?",
+     "name": "Will leads know the first reply is automated?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, we tailor the qualifying questions and messaging to the source and listing type."
+      "text": "The first message is short, mentions the property they asked about and comes from your number. When they reply, you or the AI assistant take it from there, whichever you prefer."
      }
     },
     {
      "@type": "Question",
-     "name": "How long does a typical build take?",
+     "name": "Can this help property managers too?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Most lead-routing or response-agent builds are live in one to two weeks once we've scoped your stack."
+      "text": "Yes. Property managers usually start with maintenance request triage, tenant updates and lease renewal reminders, connected to their property management software or a spreadsheet."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should a brokerage buy software or hire an agency?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Buy software when one tool already does what you need. Hire an agency when your process runs across several tools, or when you want automation built around how your team already works. We often build on top of the CRM you already pay for."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does it take to go live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A single workflow, such as instant replies to portal leads, is usually live within a week. Larger systems that connect several tools take longer, and you get a timeline before we start."
      }
     }
    ]
@@ -257,7 +366,7 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
       <li class="has-dropdown" id="servicesDropdown">
         <span class="dropdown-trigger">Services <svg class="icon chevron" style="width:11px;height:11px;"><use href="#i-arrow" style="transform:rotate(90deg);transform-origin:center"/></svg></span>
         <div class="nav-dropdown-panel svc-panel">
-          <a href="/services/repetitive-task-automation.html">Repetitive Task Automation</a>
+          <a href="/services/repetitive-task-automation.html" class="current">Repetitive Task Automation</a>
           <a href="/services/data-entry-automation.html">Data Entry Automation</a>
           <a href="/services/reporting-automation.html">Reporting Automation</a>
           <a href="/services/n8n-make-zapier-experts.html">n8n, Make &amp; Zapier Experts</a>
@@ -267,19 +376,21 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
       <li class="has-dropdown" id="industriesDropdown">
         <span class="dropdown-trigger">Industries <svg class="icon chevron" style="width:11px;height:11px;"><use href="#i-arrow" style="transform:rotate(90deg);transform-origin:center"/></svg></span>
         <div class="nav-dropdown-panel">
-          <a href="clinics.html">Clinics</a>
-          <a href="law-firms.html">Law Firms</a>
-          <a href="e-commerce.html">E-Commerce</a>
-          <a href="marketing-agencies.html">Marketing Agencies</a>
-          <a href="construction.html">Construction</a>
-          <a href="b2b-saas.html">B2B SaaS</a>
-          <a href="real-estate.html" class="current">Real Estate</a>
-          <a href="consultants.html">Consultants</a>
-          <a href="manufacturing.html">Manufacturing</a>
-          <a href="field-services.html">Field Services</a>
-          <a href="distribution-logistics.html">Distribution &amp; Logistics</a>
-          <a href="financial-services.html">Financial Services</a>
-          <a href="pe-portfolio.html">PE Portfolio Companies</a>
+          <a href="/industries/clinics.html">Clinics &amp; Dental</a>
+          <a href="/industries/law-firms.html">Law Firms</a>
+          <a href="/industries/roofing.html">Roofing</a>
+          <a href="/industries/field-services.html">HVAC &amp; Field Services</a>
+          <a href="/industries/construction.html">Construction</a>
+          <a href="/industries/real-estate.html" class="current">Real Estate</a>
+          <a href="/industries/e-commerce.html">E-Commerce</a>
+          <a href="/industries/marketing-agencies.html">Marketing Agencies</a>
+          <a href="/industries/b2b-saas.html">B2B SaaS</a>
+          <a href="/industries/consultants.html">Consultants</a>
+          <a href="/industries/financial-services.html">Accounting &amp; Finance</a>
+          <a href="/industries/manufacturing.html">Manufacturing</a>
+          <a href="/industries/distribution-logistics.html">Distribution &amp; Logistics</a>
+          <a href="/industries/pe-portfolio.html">PE Portfolio Companies</a>
+          <a href="/industries/">All Industries</a>
         </div>
       </li>
       <li><a href="/#team">Team</a></li>
@@ -298,13 +409,15 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
   <div class="hero-bg"></div>
   <div class="hero-dots"></div>
   <div class="container hero-content">
-    <div class="hero-badge reveal"><span class="dot"></span>AI for Real Estate &middot; Software Only</div>
-    <h1 class="reveal">Leads that get a response <span class="highlight">in minutes, not days.</span></h1>
-    <p class="hero-sub reveal">Slow follow-up loses deals before a human even sees the lead. We build the systems that respond and route the moment someone shows interest.</p>
+    <nav class="svc-crumbs reveal" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/industries/">Industries</a><span class="sep">/</span>Real Estate</nav>
+    <div class="hero-badge reveal"><span class="dot"></span>Real Estate &middot; Lead Response, Showings, Transactions</div>
+    <h1 class="reveal">AI automation for real estate agents and teams <span class="highlight">that replies before another agent does.</span></h1>
+    <p class="hero-sub reveal">MinCac builds AI automation for real estate agents, teams, brokerages and property managers. Portal and website leads get a reply within minutes, showings and calls get booked, every lead is tagged and followed up in your CRM, and contract deadlines no longer depend on memory. We connect Follow Up Boss, kvCORE, Lofty, Gmail and your other tools with n8n, Make or Zapier. Every project has a fixed price, and most single workflows go live in about a week.</p>
     <div class="hero-ctas reveal">
       <a href="https://calendly.com/tahaiftikhar1991/30min" target="_blank" rel="noopener" class="btn-primary">Book a Call <svg class="icon" style="width:15px;height:15px;stroke:#fff"><use href="#i-arrow"/></svg></a>
-      <a href="#ind-caps" class="btn-glass">See What We Build</a>
+      <a href="/audit" class="btn-glass">Get a Free Automation Audit</a>
     </div>
+    <span class="ind-updated reveal">Updated 16 December 2026</span>
   </div>
 </section>
 
@@ -313,67 +426,160 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
     <div class="problem-grid">
       <div>
         <span class="section-label reveal">The Problem</span>
-        <h2 class="section-title reveal">Your leads go cold <span class="gradient-text">waiting on a callback</span></h2>
-        <p class="section-sub reveal">Every hour between an inquiry and a response is an hour a competitor could get there first.</p>
+        <h2 class="section-title reveal">Leads go cold <span class="gradient-text">while you&rsquo;re showing homes</span></h2>
+        <p class="section-sub reveal">Agents spend the day in the car and at showings, and the inbox fills up in the meantime.</p>
       </div>
       <ul class="problem-list">
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-clock"/></svg></span><span>Leads from your website, Zillow, or ads sit unanswered until someone gets around to it.</span></li>
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-workflow"/></svg></span><span>Leads get manually re-typed into the CRM from five different sources.</span></li>
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-doc"/></svg></span><span>Follow-up sequences, if they exist, are the same generic email for every lead regardless of what they're looking for.</span></li>
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-warning"/></svg></span><span>Agents don't know which leads are actually worth a callback until they've already called a dozen of them.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-clock"/></svg></span><span>Zillow, Realtor.com and website leads arrive while you&rsquo;re with a client, and the reply goes out hours later.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-doc"/></svg></span><span>Leads sit in the CRM without tags or a follow-up plan, so the database stops being useful.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-workflow"/></svg></span><span>Showing requests turn into a long string of texts about times.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-warning"/></svg></span><span>Inspection, appraisal and financing deadlines are tracked by hand across several deals at once.</span></li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="section" id="ind-caps">
+<section class="section" id="what-we-automate">
   <div class="container">
     <div class="center">
-      <span class="section-label reveal">What We'd Build</span>
-      <h2 class="section-title reveal">Three systems, zero cold leads</h2>
-      <p class="section-sub reveal" style="margin:0 auto;">All software, all remote, nothing that requires anyone on-site.</p>
+      <span class="section-label reveal">What We Automate</span>
+      <h2 class="section-title reveal">What we automate for real estate</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">Each of these is a single workflow that can go live on its own.</p>
     </div>
     <div class="ind-cap-grid">
       <div class="ind-cap-card reveal">
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-clock"/></svg></div>
+        <h3>Instant lead response</h3>
+        <p>Portal, website and ad leads get a personal text and email within minutes that asks about their timeline and offers a call. Research published in <a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads" target="_blank" rel="noopener">Harvard Business Review</a> found that companies replying to online leads within an hour were far more likely to qualify them than companies that waited longer.</p>
+      </div>
+      <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-workflow"/></svg></div>
-        <h4>Lead Routing &amp; CRM Automation</h4>
-        <p>New leads from every source land in your CRM automatically and route to the right agent instantly, no manual re-entry.</p>
+        <h3>Lead routing for teams</h3>
+        <p>Leads are assigned by area, price range or round robin, and reassigned if the first agent doesn&rsquo;t respond in time.</p>
       </div>
       <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-chip"/></svg></div>
-        <h4>AI Response &amp; Qualification Agents</h4>
-        <p>Conversational agents that respond to new inquiries within minutes, ask qualifying questions, and hand off warm leads to an agent.</p>
+        <h3>AI lead qualification</h3>
+        <p>An AI assistant asks buyers and sellers the basics, such as budget, area, timeline and whether they&rsquo;re pre-approved, and writes the answers into your CRM.</p>
+      </div>
+      <div class="ind-cap-card reveal">
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-doc"/></svg></div>
+        <h3>Showing scheduling</h3>
+        <p>Buyers pick a showing slot from your calendar, and confirmations and reminders go out on their own.</p>
+      </div>
+      <div class="ind-cap-card reveal">
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-eye"/></svg></div>
+        <h3>Transaction deadline tracking</h3>
+        <p>Key dates from each contract, including inspection, appraisal, financing and closing, become reminders for you, your client and the lender.</p>
       </div>
       <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-dashboard"/></svg></div>
-        <h4>Pipeline &amp; Listing Dashboards</h4>
-        <p>Real-time visibility into lead source performance and pipeline status, pulled straight from your CRM and listing platforms.</p>
+        <h3>Property management workflows</h3>
+        <p>For property managers, maintenance requests are sorted and sent to the right vendor and tenants get updates. Rent reminders and renewal notices go out on schedule.</p>
       </div>
     </div>
   </div>
 </section>
 
-<div class="stat-bar">
-  <div class="ind-stats-note">Illustrative example, not a specific client result</div>
+<section class="section alt" id="how-it-works">
   <div class="container">
-    <div class="stat-bar-inner">
-      <div class="stat-bar-item reveal"><span class="stat-bar-num">Minutes</span><span class="stat-bar-label">Lead Response Time</span></div>
-      <div class="stat-bar-item reveal"><span class="stat-bar-num">Automated</span><span class="stat-bar-label">CRM Entry &amp; Routing</span></div>
-      <div class="stat-bar-item reveal"><span class="stat-bar-num">Qualified</span><span class="stat-bar-label">Leads Before Agent Callback</span></div>
+    <div class="center">
+      <span class="section-label reveal">Step by Step</span>
+      <h2 class="section-title reveal">How instant lead response works, step by step</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">Most agents start here, because every later step depends on the first reply.</p>
+    </div>
+    <div class="svc-steps four">
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 01</span>
+        <h3>Lead arrives</h3>
+        <p>A buyer asks about a listing through Zillow, Realtor.com, your website or a Facebook ad. The lead lands in your CRM or inbox and the workflow starts.</p>
+      </div>
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 02</span>
+        <h3>First reply in minutes</h3>
+        <p>They get a text and email in your name that mentions the property they asked about and asks one or two questions, like when they want to move.</p>
+      </div>
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 03</span>
+        <h3>AI qualifies and tags</h3>
+        <p>An AI model reads their replies and saves them in Follow Up Boss or your CRM as tags and notes, such as pre-approved, first-time buyer or selling first.</p>
+      </div>
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 04</span>
+        <h3>You get the hot ones</h3>
+        <p>Ready-to-act leads go to your phone right away. Everyone else goes into a follow-up plan that matches their timeline.</p>
+      </div>
     </div>
   </div>
-</div>
+</section>
 
-<section class="section ind-scenario">
+<section class="section" id="rules">
   <div class="container">
-    <div class="center" style="margin-bottom:20px;">
-      <span class="section-label reveal">Example Scenario</span>
-      <h2 class="section-title reveal" style="max-width:640px;margin-left:auto;margin-right:auto;">What this could look like <span class="gradient-text">in practice</span></h2>
+    <div class="center">
+      <span class="section-label reveal">Getting It Right</span>
+      <h2 class="section-title reveal">Fair housing, texting consent and your CRM</h2>
     </div>
-    <div class="ind-scenario-box reveal">
-      <span class="ind-scenario-label">Illustrative, not an actual client</span>
-      <p>Picture a brokerage getting leads from a website form, Zillow, and paid ads, each landing in a different inbox. An automated system pulls every lead into one CRM instantly, an AI agent responds within minutes to ask qualifying questions, and the routed lead lands on an agent's desk already warm.</p>
-      <p style="margin-top:14px;">The lead that used to wait a day for a callback now gets a response before they've closed the browser tab.</p>
+    <div class="ind-rules reveal">
+      <p>Automated messages follow the same fair housing rules as anything you write yourself. AI replies stick to facts about the property and the process, and the assistant never steers anyone toward or away from a neighbourhood.</p>
+      <p>Texting leads needs their consent under the TCPA. We make sure each form captures it, log where consent came from and stop messages as soon as someone replies STOP.</p>
+      <p>Your CRM stays the source of truth. Every automated message and reply is logged on the contact, so anyone on your team can read the whole conversation.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="first-project">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Cost and Timeline</span>
+      <h2 class="section-title reveal">What a first project looks like</h2>
+    </div>
+    <div class="svc-table-wrap reveal">
+      <table class="svc-table">
+        <tbody>
+          <tr><th>First workflow</th><td>Text and email reply within minutes for portal and website leads, saved to your CRM</td></tr>
+          <tr><th>Connects</th><td>Zillow, Realtor.com, your website, Follow Up Boss, kvCORE or Lofty, Gmail, your phone number</td></tr>
+          <tr><th>Time to go live</th><td>About a week for a single workflow. Larger systems get a timeline before we start.</td></tr>
+          <tr><th>Price</th><td>Fixed, quoted after a 30-minute call and before any work starts.</td></tr>
+          <tr><th>Running cost</th><td>Your n8n, Make or Zapier plan plus any AI usage. See the <a href="/guides/n8n-vs-make-vs-zapier.html">price guide</a>.</td></tr>
+          <tr><th>You own</th><td>The workflows, in your accounts, with a written guide and error alerts.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="proof">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Real Work</span>
+      <h2 class="section-title reveal">Projects built from <span class="gradient-text">the same pieces</span></h2>
+    </div>
+    <div class="svc-proof-grid">
+      <img src="/img/linkedin-automation-workflow.webp" width="900" height="460" alt="LinkedIn to HubSpot workflow built in n8n" class="svc-proof-img reveal" loading="lazy">
+      <ul class="svc-proof-list">
+        <li class="reveal">A B2B sales team was copying every LinkedIn conversation into HubSpot by hand. We connected HeyReach, Clay and n8n so new conversations and contact details flow into HubSpot on their own. It removed 14 hours a week of manual entry.</li>
+        <li class="reveal">For an Instagram-led business, an n8n and ManyChat auto-responder now answers DMs and logs every lead. It saved 8 hours a week of replying by hand.</li>
+        <li class="reveal">Our own <a href="/audit">automation audit bot</a> is an AI agent that runs on n8n, self-hosted on Railway. It interviews a business owner about their week and returns a list of tasks worth automating.</li>
+      </ul>
+    </div>
+    <span class="svc-sub-label">Tools we connect</span>
+    <ul class="svc-tools reveal"><li>Follow Up Boss</li><li>kvCORE</li><li>Lofty</li><li>Zillow</li><li>Realtor.com</li><li>Dotloop</li><li>SkySlope</li><li>AppFolio</li><li>Buildium</li><li>n8n</li><li>Make</li><li>Zapier</li></ul>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Frequently Asked</span>
+      <h2 class="section-title reveal">Questions we get <span class="gradient-text">most often</span></h2>
+    </div>
+    <div class="ind-faq">
+      <details class="reveal"><summary>How much does AI automation cost for a real estate agent or team?</summary><p>Each project has a fixed price, quoted after a 30-minute call and before any work starts. The price depends on how many tools are connected and how many steps need a person to review them. You also pay for the automation platform itself, and our <a href="/guides/n8n-vs-make-vs-zapier.html">n8n, Make and Zapier price guide</a> shows what those plans cost.</p></details>
+      <details class="reveal"><summary>Does this work with Follow Up Boss?</summary><p>Yes. Follow Up Boss has an open API and a Zapier app, so leads, tags, notes and tasks can all be updated automatically. We also work with kvCORE, Lofty and other real estate CRMs.</p></details>
+      <details class="reveal"><summary>Will leads know the first reply is automated?</summary><p>The first message is short, mentions the property they asked about and comes from your number. When they reply, you or the AI assistant take it from there, whichever you prefer.</p></details>
+      <details class="reveal"><summary>Can this help property managers too?</summary><p>Yes. Property managers usually start with maintenance request triage, tenant updates and lease renewal reminders, connected to their property management software or a spreadsheet.</p></details>
+      <details class="reveal"><summary>Should a brokerage buy software or hire an agency?</summary><p>Buy software when one tool already does what you need. Hire an agency when your process runs across several tools, or when you want automation built around how your team already works. We often build on top of the CRM you already pay for.</p></details>
+      <details class="reveal"><summary>How long does it take to go live?</summary><p>A single workflow, such as instant replies to portal leads, is usually live within a week. Larger systems that connect several tools take longer, and you get a timeline before we start.</p></details>
     </div>
   </div>
 </section>
@@ -381,14 +587,22 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 <section class="section">
   <div class="container">
     <div class="center">
-      <span class="section-label reveal">Frequently Asked</span>
-      <h2 class="section-title reveal">Questions brokerages <span class="gradient-text">actually ask</span></h2>
+      <span class="section-label reveal">Keep Exploring</span>
+      <h2 class="section-title reveal">Related services and industries</h2>
     </div>
-    <div class="ind-faq">
-      <details class="reveal"><summary>Can this integrate with our existing CRM and lead sources?</summary><p>Yes, we build on top of the CRM and lead sources you already use, whether that's a major platform or something custom.</p></details>
-      <details class="reveal"><summary>Will an AI agent replace our agents?</summary><p>No, it handles the instant first response and qualification, your agents close the deal.</p></details>
-      <details class="reveal"><summary>Can response messaging be customized per listing or campaign?</summary><p>Yes, we tailor the qualifying questions and messaging to the source and listing type.</p></details>
-      <details class="reveal"><summary>How long does a typical build take?</summary><p>Most lead-routing or response-agent builds are live in one to two weeks once we've scoped your stack.</p></details>
+    <span class="svc-sub-label" style="margin-top:36px;">Services</span>
+    <div class="svc-related reveal">
+      <a href="/services/repetitive-task-automation.html">Repetitive Task Automation <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/services/data-entry-automation.html">Data Entry Automation <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/services/n8n-make-zapier-experts.html">n8n, Make &amp; Zapier Experts <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/guides/n8n-vs-make-vs-zapier.html">n8n vs Make vs Zapier Pricing <svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+    <span class="svc-sub-label">Industries</span>
+    <div class="svc-related reveal">
+      <a href="/industries/roofing.html">Roofing <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/industries/law-firms.html">Law Firms <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/industries/consultants.html">Consultants <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/industries/">All Industries <svg class="icon"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -396,10 +610,11 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 <section class="section cta-section">
   <div class="cta-bg"></div>
   <div class="container">
-    <h2 class="section-title reveal" style="max-width:600px;margin:0 auto 16px;">Ready to <span class="gradient-text">respond first</span>, every time?</h2>
-    <p class="section-sub reveal" style="margin:0 auto 36px;text-align:center;">Book a 30-minute call. We'll map your lead flow and show you exactly where automation fits.</p>
+    <h2 class="section-title reveal" style="max-width:680px;margin:0 auto 16px;">Reply to every lead <span class="gradient-text">within minutes</span></h2>
+    <p class="section-sub reveal" style="margin:0 auto 36px;text-align:center;">Book a 30-minute call and we&rsquo;ll map how leads reach you today, or run the free automation audit first.</p>
     <div class="reveal" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
       <a href="https://calendly.com/tahaiftikhar1991/30min" target="_blank" rel="noopener" class="btn-primary" style="font-size:16px;padding:18px 42px;">Book Your Strategy Call <svg class="icon" style="width:15px;height:15px;stroke:#fff"><use href="#i-arrow"/></svg></a>
+      <a href="/audit" class="btn-outline">Free Automation Audit</a>
     </div>
   </div>
 </section>
