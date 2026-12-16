@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Automation for Law Firms | MinCac</title>
-<meta name="description" content="MinCac builds AI systems for law firms: document intake, case tracking automation, and billing dashboards. Software only, no on-site work.">
+<title>AI Automation Agency for Law Firms | MinCac</title>
+<meta name="description" content="MinCac builds AI automation for law firms. Leads get a reply in minutes, consults book themselves and Clio or MyCase stays current. Fixed price.">
 <link rel="canonical" href="https://mincac.com/industries/law-firms.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MinCac">
-<meta property="og:title" content="AI Automation for Law Firms | MinCac">
-<meta property="og:description" content="MinCac builds AI systems for law firms: document intake, case tracking automation, and billing dashboards. Software only, no on-site work.">
+<meta property="og:title" content="AI Automation Agency for Law Firms | MinCac">
+<meta property="og:description" content="MinCac builds AI automation for law firms. Leads get a reply in minutes, consults book themselves and Clio or MyCase stays current. Fixed price.">
 <meta property="og:url" content="https://mincac.com/industries/law-firms.html">
 <meta property="og:image" content="https://mincac.com/img/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -164,11 +164,98 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 /* Services dropdown: single column */
 .nav-dropdown-panel.svc-panel { grid-template-columns: 1fr; width: 280px; }
 @media (max-width: 860px) { .nav-dropdown-panel.svc-panel { width: 100%; } }
+
+.section.alt { background: var(--bg-primary); }
+.svc-crumbs { font-family: var(--font-mono); font-size: 11.5px; color: var(--hero-text-muted); margin-bottom: 20px; }
+.svc-crumbs a { color: var(--hero-text-secondary); text-decoration: none; }
+.svc-crumbs a:hover { color: var(--hero-text-primary); }
+.svc-crumbs .sep { margin: 0 8px; }
+.ind-cap-card h3 { font-family: var(--font-heading); font-size: 17px; font-weight: 600; margin-bottom: 10px; }
+.ind-cap-card p a, .svc-proof-list a, .ind-faq p a { color: var(--purple); text-decoration: underline; text-underline-offset: 3px; }
+a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
+.svc-hub-grid { grid-template-columns: repeat(2, 1fr); }
+.svc-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; color: var(--purple); font-size: 13.5px; font-weight: 600; }
+.svc-more .icon { width: 14px; height: 14px; }
+.btn-outline { display: inline-flex; align-items: center; gap: 10px; padding: 18px 36px; background: transparent; border: 1px solid var(--border); border-radius: 100px; color: var(--text-primary); font-size: 16px; text-decoration: none; transition: border-color 0.3s; }
+.btn-outline:hover { border-color: var(--border-hover); }
+.svc-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 44px; }
+.svc-step { padding: 30px 26px; border: 1px solid var(--border); border-radius: 18px; background: var(--bg-card); }
+.svc-step-num { font-family: var(--font-mono); font-size: 12px; letter-spacing: 2px; color: var(--teal-ink); display: block; margin-bottom: 14px; }
+.svc-step h3 { font-family: var(--font-heading); font-size: 17px; font-weight: 600; margin-bottom: 10px; }
+.svc-step p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.65; }
+.svc-proof-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 44px; align-items: center; margin-top: 44px; }
+.svc-proof-img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--border); }
+.svc-proof-list { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+.svc-proof-list li { padding: 22px 24px; background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--teal); border-radius: 14px; font-size: 14.5px; line-height: 1.75; color: var(--text-secondary); }
+.svc-sub-label { display: block; text-align: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); margin-top: 52px; }
+.svc-tools { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }
+.svc-tools li { padding: 8px 16px; border: 1px solid var(--border); border-radius: 100px; background: var(--bg-card); font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary); }
+.svc-table-wrap { max-width: 920px; margin: 44px auto 0; overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; }
+.svc-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; }
+.svc-table th, .svc-table td { padding: 16px 18px; text-align: left; vertical-align: top; line-height: 1.55; border-bottom: 1px solid var(--border); }
+.svc-table thead th { font-family: var(--font-heading); font-size: 15px; background: var(--bg-card); }
+.svc-table tbody th { width: 20%; font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); }
+.svc-table td { color: var(--text-secondary); }
+.svc-table tbody tr:last-child th, .svc-table tbody tr:last-child td { border-bottom: none; }
+.svc-table-note { max-width: 920px; margin: 14px auto 0; text-align: center; font-size: 12.5px; color: var(--text-muted); }
+.svc-related { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 18px; }
+.svc-related a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 20px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg-card); color: var(--text-primary); text-decoration: none; font-size: 14.5px; font-weight: 500; transition: border-color 0.2s; }
+.svc-related a:hover { border-color: var(--border-hover); }
+.svc-related .icon { width: 16px; height: 16px; color: var(--purple); }
+@media (max-width: 900px) { .svc-proof-grid { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .svc-steps, .svc-hub-grid { grid-template-columns: 1fr; } }
+
+/* Industry pages */
+.ind-updated { display: block; margin-top: 22px; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 1px; color: var(--text-muted); }
+.svc-steps.four { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 860px) { .svc-steps.four { grid-template-columns: 1fr; } }
+.ind-rules { max-width: 760px; margin: 36px auto 0; }
+.ind-rules p { font-size: 15.5px; line-height: 1.8; color: var(--text-secondary); margin-top: 16px; }
+.ind-rules p:first-child { margin-top: 0; }
+.ind-rules a, .svc-table a, .hero-sub a { color: var(--teal-ink); text-decoration: underline; text-underline-offset: 3px; }
+.ind-cap-card h3 a { color: inherit; text-decoration: none; }
+.ind-cap-card h3 a:hover { color: var(--teal-ink); }
+.ind-card-more { display: inline-block; margin-top: 12px; font-size: 13px; color: var(--teal-ink); text-decoration: none; }
 </style>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://mincac.com/industries/law-firms.html#webpage",
+   "url": "https://mincac.com/industries/law-firms.html",
+   "name": "AI Automation Agency for Law Firms | MinCac",
+   "description": "MinCac builds AI automation for law firms. Leads get a reply in minutes, consults book themselves and Clio or MyCase stays current. Fixed price.",
+   "dateModified": "2026-12-16",
+   "about": {
+    "@id": "https://mincac.com/industries/law-firms.html#service"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://mincac.com/#organization",
+    "name": "MinCac",
+    "url": "https://mincac.com/"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://mincac.com/industries/law-firms.html#service",
+   "name": "AI automation for law firms",
+   "serviceType": "AI automation",
+   "url": "https://mincac.com/industries/law-firms.html",
+   "description": "MinCac is an AI automation agency that builds intake, follow-up and case-update workflows for small and mid-size law firms. We connect the tools you already use, like Clio, MyCase, Lawmatics, Gmail or Outlook, with n8n, Make or Zapier, and keep a lawyer in the loop on anything that needs judgment. Every project has a fixed price, and most single workflows go live in about a week.",
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://mincac.com/#organization",
+    "name": "MinCac",
+    "url": "https://mincac.com/"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Law firms"
+   }
+  },
   {
    "@type": "BreadcrumbList",
    "itemListElement": [
@@ -181,6 +268,12 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
     {
      "@type": "ListItem",
      "position": 2,
+     "name": "Industries",
+     "item": "https://mincac.com/industries/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
      "name": "Law Firms",
      "item": "https://mincac.com/industries/law-firms.html"
     }
@@ -191,34 +284,50 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Will an AI system replace our associates' judgment?",
+     "name": "How much does AI automation cost for a law firm?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. The AI handles the repeatable parts, intake triage, document sorting, deadline tracking, so your attorneys spend their time on judgment calls, not paperwork."
+      "text": "Each project has a fixed price, quoted after a 30-minute call and before any work starts. The price depends on how many tools are connected and how many steps need a person to review them. You also pay for the automation platform itself, and our n8n, Make and Zapier price guide shows what those plans cost."
      }
     },
     {
      "@type": "Question",
-     "name": "Can this work with our existing case management software?",
+     "name": "Can AI answer the phone for our firm?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. We build integrations against your existing systems, whether that's Clio, MyCase, or something custom, rather than asking you to switch platforms."
+      "text": "It can answer simple calls, take the caller’s details and book a consult. Most firms start with missed calls and after-hours enquiries, and a person handles anything sensitive, such as a caller facing a deadline."
      }
     },
     {
      "@type": "Question",
-     "name": "How do you handle client confidentiality?",
+     "name": "Do we have to switch from Clio or MyCase?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Every system we build respects your existing access controls and data handling requirements. We scope this explicitly with you before any build starts."
+      "text": "No. We connect the tools you already use through their APIs or their Zapier and Make apps. If a tool has neither, we work from email notifications or exports."
      }
     },
     {
      "@type": "Question",
-     "name": "How long does a typical build take?",
+     "name": "Should we buy intake software like Lawmatics instead?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Most firm intake or tracking automations are live in one to two weeks once we've scoped the workflow with you."
+      "text": "Intake software is a good choice if you want one product and are happy to work its way. An agency makes more sense when your intake runs across several tools or has steps no single product covers. We can also build around intake software you already pay for."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will AI give legal advice to our prospects?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The workflows ask questions, collect facts and book time with a lawyer. Any message that could read as advice goes to a lawyer for review first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does it take to go live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A single workflow, such as instant replies to new enquiries, is usually live within a week. Larger systems that connect several tools take longer, and you get a timeline before we start."
      }
     }
    ]
@@ -257,7 +366,7 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
       <li class="has-dropdown" id="servicesDropdown">
         <span class="dropdown-trigger">Services <svg class="icon chevron" style="width:11px;height:11px;"><use href="#i-arrow" style="transform:rotate(90deg);transform-origin:center"/></svg></span>
         <div class="nav-dropdown-panel svc-panel">
-          <a href="/services/repetitive-task-automation.html">Repetitive Task Automation</a>
+          <a href="/services/repetitive-task-automation.html" class="current">Repetitive Task Automation</a>
           <a href="/services/data-entry-automation.html">Data Entry Automation</a>
           <a href="/services/reporting-automation.html">Reporting Automation</a>
           <a href="/services/n8n-make-zapier-experts.html">n8n, Make &amp; Zapier Experts</a>
@@ -267,19 +376,21 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
       <li class="has-dropdown" id="industriesDropdown">
         <span class="dropdown-trigger">Industries <svg class="icon chevron" style="width:11px;height:11px;"><use href="#i-arrow" style="transform:rotate(90deg);transform-origin:center"/></svg></span>
         <div class="nav-dropdown-panel">
-          <a href="clinics.html">Clinics</a>
-          <a href="law-firms.html" class="current">Law Firms</a>
-          <a href="e-commerce.html">E-Commerce</a>
-          <a href="marketing-agencies.html">Marketing Agencies</a>
-          <a href="construction.html">Construction</a>
-          <a href="b2b-saas.html">B2B SaaS</a>
-          <a href="real-estate.html">Real Estate</a>
-          <a href="consultants.html">Consultants</a>
-          <a href="manufacturing.html">Manufacturing</a>
-          <a href="field-services.html">Field Services</a>
-          <a href="distribution-logistics.html">Distribution &amp; Logistics</a>
-          <a href="financial-services.html">Financial Services</a>
-          <a href="pe-portfolio.html">PE Portfolio Companies</a>
+          <a href="/industries/clinics.html">Clinics &amp; Dental</a>
+          <a href="/industries/law-firms.html" class="current">Law Firms</a>
+          <a href="/industries/roofing.html">Roofing</a>
+          <a href="/industries/field-services.html">HVAC &amp; Field Services</a>
+          <a href="/industries/construction.html">Construction</a>
+          <a href="/industries/real-estate.html">Real Estate</a>
+          <a href="/industries/e-commerce.html">E-Commerce</a>
+          <a href="/industries/marketing-agencies.html">Marketing Agencies</a>
+          <a href="/industries/b2b-saas.html">B2B SaaS</a>
+          <a href="/industries/consultants.html">Consultants</a>
+          <a href="/industries/financial-services.html">Accounting &amp; Finance</a>
+          <a href="/industries/manufacturing.html">Manufacturing</a>
+          <a href="/industries/distribution-logistics.html">Distribution &amp; Logistics</a>
+          <a href="/industries/pe-portfolio.html">PE Portfolio Companies</a>
+          <a href="/industries/">All Industries</a>
         </div>
       </li>
       <li><a href="/#team">Team</a></li>
@@ -298,13 +409,15 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
   <div class="hero-bg"></div>
   <div class="hero-dots"></div>
   <div class="container hero-content">
-    <div class="hero-badge reveal"><span class="dot"></span>AI for Law Firms &middot; Software Only, No On-Site Work</div>
-    <h1 class="reveal">Law firms that <span class="highlight">stop billing hours to admin.</span></h1>
-    <p class="hero-sub reveal">Document review, intake, and case tracking eat associate time that should go to actual legal work. We build the AI systems that take the paperwork off your desk.</p>
+    <nav class="svc-crumbs reveal" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/industries/">Industries</a><span class="sep">/</span>Law Firms</nav>
+    <div class="hero-badge reveal"><span class="dot"></span>Law Firms &middot; Intake, Follow-Up, Case Updates</div>
+    <h1 class="reveal">AI automation for law firms, <span class="highlight">from first call to signed engagement letter.</span></h1>
+    <p class="hero-sub reveal">MinCac is an AI automation agency that builds intake, follow-up and case-update workflows for small and mid-size law firms. We connect the tools you already use, like Clio, MyCase, Lawmatics, Gmail or Outlook, with n8n, Make or Zapier, and keep a lawyer in the loop on anything that needs judgment. Every project has a fixed price, and most single workflows go live in about a week.</p>
     <div class="hero-ctas reveal">
       <a href="https://calendly.com/tahaiftikhar1991/30min" target="_blank" rel="noopener" class="btn-primary">Book a Call <svg class="icon" style="width:15px;height:15px;stroke:#fff"><use href="#i-arrow"/></svg></a>
-      <a href="#ind-caps" class="btn-glass">See What We Build</a>
+      <a href="/audit" class="btn-glass">Get a Free Automation Audit</a>
     </div>
+    <span class="ind-updated reveal">Updated 16 December 2026</span>
   </div>
 </section>
 
@@ -313,67 +426,160 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
     <div class="problem-grid">
       <div>
         <span class="section-label reveal">The Problem</span>
-        <h2 class="section-title reveal">Your associates are <span class="gradient-text">buried in paperwork</span>, not casework</h2>
-        <p class="section-sub reveal">Every hour spent on intake, sorting, and status-chasing is an hour not spent on the work that actually bills.</p>
+        <h2 class="section-title reveal">Where a firm&rsquo;s <span class="gradient-text">admin time</span> goes</h2>
+        <p class="section-sub reveal">The leads a firm loses usually go quiet between the first call and the first reply.</p>
       </div>
       <ul class="problem-list">
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-clock"/></svg></span><span>Associates spend hours on document review and discovery that a trained AI model can triage in minutes.</span></li>
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-doc"/></svg></span><span>Client intake forms sit in someone's inbox for days before a case even gets opened.</span></li>
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-workflow"/></svg></span><span>Case status lives in six different places, email threads, shared drives, sticky notes, nobody has one clear view.</span></li>
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-warning"/></svg></span><span>Billing happens after the fact, so realization rates suffer and nobody notices until the invoice goes out.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-clock"/></svg></span><span>A new enquiry comes in at 7 pm through the website form and nobody sees it until the next morning.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-doc"/></svg></span><span>Intake staff retype the same caller details into the case management system, the conflict list and the calendar.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-workflow"/></svg></span><span>Consults get booked through phone tag, and some prospects stop answering before a time is agreed.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-warning"/></svg></span><span>Clients call to ask where their matter stands because status updates depend on someone remembering to send them.</span></li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="section" id="ind-caps">
+<section class="section" id="what-we-automate">
   <div class="container">
     <div class="center">
-      <span class="section-label reveal">What We'd Build</span>
-      <h2 class="section-title reveal">Three systems, one less paperwork problem</h2>
-      <p class="section-sub reveal" style="margin:0 auto;">All software, all remote, nothing that requires anyone on-site.</p>
+      <span class="section-label reveal">What We Automate</span>
+      <h2 class="section-title reveal">What we automate for law firms</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">Each of these is a single workflow that can go live on its own.</p>
     </div>
     <div class="ind-cap-grid">
       <div class="ind-cap-card reveal">
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-clock"/></svg></div>
+        <h3>Instant replies to new enquiries</h3>
+        <p>Web forms, missed calls and directory leads get a reply within minutes, day or night. The reply asks the questions your intake team would ask and offers consult times from your real calendar.</p>
+      </div>
+      <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-doc"/></svg></div>
-        <h4>Document Review &amp; Intake AI</h4>
-        <p>AI agents trained on your intake forms and case types pre-screen new matters, flag missing information, and route them to the right associate, no manual triage.</p>
+        <h3>Intake that fills your case system</h3>
+        <p>Answers from the intake form create the contact and the matter in Clio, MyCase or PracticePanther, with practice area and lead source tagged. See <a href="/services/data-entry-automation.html">data entry automation</a>.</p>
+      </div>
+      <div class="ind-cap-card reveal">
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-eye"/></svg></div>
+        <h3>Conflict check prep</h3>
+        <p>The names of the prospect and any opposing parties are searched against your existing contacts and matters. Possible matches go to the responsible lawyer, who makes the call.</p>
       </div>
       <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-workflow"/></svg></div>
-        <h4>Case &amp; Matter Tracking Automation</h4>
-        <p>Connect your case management system, calendar, and email so deadlines, filings, and client communications stay in sync automatically, nothing falls through email.</p>
+        <h3>Consult booking and reminders</h3>
+        <p>Prospects book a consult from a link and get text and email reminders. Anyone who misses the slot gets a rebooking message the same day.</p>
+      </div>
+      <div class="ind-cap-card reveal">
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-chip"/></svg></div>
+        <h3>Documents from your templates</h3>
+        <p>Engagement letters, fee agreements and standard letters are filled from matter data using your own templates. An AI model can draft routine letters for a lawyer to review.</p>
       </div>
       <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-dashboard"/></svg></div>
-        <h4>Billing &amp; Realization Dashboards</h4>
-        <p>Real-time dashboards on billable hours, realization rates, and matter profitability, pulled straight from your existing time-tracking and billing tools.</p>
+        <h3>Matter updates and intake reporting</h3>
+        <p>Clients get a short status email when their matter moves to a new stage. Partners get a weekly report on leads by source, consults booked and engagements signed. See <a href="/services/reporting-automation.html">reporting automation</a>.</p>
       </div>
     </div>
   </div>
 </section>
 
-<div class="stat-bar">
-  <div class="ind-stats-note">Illustrative example, not a specific client result</div>
+<section class="section alt" id="how-it-works">
   <div class="container">
-    <div class="stat-bar-inner">
-      <div class="stat-bar-item reveal"><span class="stat-bar-num">Up to 10 hrs/wk</span><span class="stat-bar-label">Time Reclaimed From Intake</span></div>
-      <div class="stat-bar-item reveal"><span class="stat-bar-num">Same-Day</span><span class="stat-bar-label">Document Triage Turnaround</span></div>
-      <div class="stat-bar-item reveal"><span class="stat-bar-num">One View</span><span class="stat-bar-label">Case Status, Always Current</span></div>
+    <div class="center">
+      <span class="section-label reveal">Step by Step</span>
+      <h2 class="section-title reveal">How an intake workflow runs, step by step</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">Most firms start here, because intake touches every new client.</p>
+    </div>
+    <div class="svc-steps four">
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 01</span>
+        <h3>Enquiry arrives</h3>
+        <p>A prospect fills in the website form or leaves a voicemail. The workflow starts within a minute, whatever the time.</p>
+      </div>
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 02</span>
+        <h3>AI reads and sorts it</h3>
+        <p>An AI model reads the message, picks the practice area and flags urgency, such as a court date next week. Anything it can&rsquo;t place goes to a person.</p>
+      </div>
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 03</span>
+        <h3>Reply and booking</h3>
+        <p>The prospect gets an email or text with two or three intake questions and a link to book a consult. The contact and a draft matter are created in your case management system.</p>
+      </div>
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 04</span>
+        <h3>Lawyer review</h3>
+        <p>The responsible lawyer gets a summary in Slack, Teams or email with any conflict matches attached. They accept the consult or hand it back, and nothing reaches the prospect as legal advice.</p>
+      </div>
     </div>
   </div>
-</div>
+</section>
 
-<section class="section ind-scenario">
+<section class="section" id="rules">
   <div class="container">
-    <div class="center" style="margin-bottom:20px;">
-      <span class="section-label reveal">Example Scenario</span>
-      <h2 class="section-title reveal" style="max-width:640px;margin-left:auto;margin-right:auto;">What this could look like <span class="gradient-text">in practice</span></h2>
+    <div class="center">
+      <span class="section-label reveal">Confidentiality</span>
+      <h2 class="section-title reveal">Client confidentiality and AI</h2>
     </div>
-    <div class="ind-scenario-box reveal">
-      <span class="ind-scenario-label">Illustrative, not an actual client</span>
-      <p>Picture a five-attorney firm where new client intake used to take two to three days to even reach the right associate. An AI intake agent reads every submission the moment it arrives, checks it against the firm's own criteria, flags anything missing, and routes it straight to the associate who handles that case type.</p>
-      <p style="margin-top:14px;">What used to sit in an inbox now reaches the right desk within the hour, and nobody had to change how they file a case.</p>
+    <div class="ind-rules reveal">
+      <p>Information a prospect shares during intake is protected even if they never hire you, under ABA Model Rule 1.18. Any automation that touches it has to keep it confidential, so client data stays inside tools you already trust and each step only sees what it needs.</p>
+      <p>The ABA&rsquo;s first ethics opinion on generative AI, <a href="https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-october/aba-ethics-opinion-generative-ai-offers-useful-framework/" target="_blank" rel="noopener">Formal Opinion 512</a> from July 2024, asks lawyers to understand how an AI tool handles client information, and to get informed consent before putting client confidences into a tool that learns from them. We use AI models that don&rsquo;t train on your data and write down where every piece of client information goes.</p>
+      <p>If you&rsquo;d rather nothing leaves your own systems, n8n can run on a server you control, so the workflows and their logs stay with the firm. In every workflow we build, the AI asks questions, collects answers and books time with a lawyer. Legal advice stays with your lawyers.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="first-project">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Cost and Timeline</span>
+      <h2 class="section-title reveal">What a first project looks like</h2>
+    </div>
+    <div class="svc-table-wrap reveal">
+      <table class="svc-table">
+        <tbody>
+          <tr><th>First workflow</th><td>Instant reply and consult booking for new web and phone enquiries</td></tr>
+          <tr><th>Connects</th><td>Your website form, phone or voicemail system, Clio or MyCase, Google or Outlook calendar</td></tr>
+          <tr><th>Time to go live</th><td>About a week for a single workflow. Larger systems get a timeline before we start.</td></tr>
+          <tr><th>Price</th><td>Fixed, quoted after a 30-minute call and before any work starts.</td></tr>
+          <tr><th>Running cost</th><td>Your n8n, Make or Zapier plan plus any AI usage. See the <a href="/guides/n8n-vs-make-vs-zapier.html">price guide</a>.</td></tr>
+          <tr><th>You own</th><td>The workflows, in your accounts, with a written guide and error alerts.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="proof">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Real Work</span>
+      <h2 class="section-title reveal">Projects built from <span class="gradient-text">the same pieces</span></h2>
+    </div>
+    <div class="svc-proof-grid">
+      <img src="/img/linkedin-automation-workflow.webp" width="900" height="460" alt="LinkedIn to HubSpot workflow built in n8n" class="svc-proof-img reveal" loading="lazy">
+      <ul class="svc-proof-list">
+        <li class="reveal">A B2B sales team was copying every LinkedIn conversation into HubSpot by hand. We connected HeyReach, Clay and n8n so new conversations and contact details flow into HubSpot on their own. It removed 14 hours a week of manual entry.</li>
+        <li class="reveal">For an Instagram-led business, an n8n and ManyChat auto-responder now answers DMs and logs every lead. It saved 8 hours a week of replying by hand.</li>
+        <li class="reveal">Our own <a href="/audit">automation audit bot</a> is an AI agent that runs on n8n, self-hosted on Railway. It interviews a business owner about their week and returns a list of tasks worth automating.</li>
+      </ul>
+    </div>
+    <span class="svc-sub-label">Tools we connect</span>
+    <ul class="svc-tools reveal"><li>Clio</li><li>MyCase</li><li>PracticePanther</li><li>Lawmatics</li><li>Outlook</li><li>Gmail</li><li>Calendly</li><li>n8n</li><li>Make</li><li>Zapier</li><li>OpenAI and Claude</li></ul>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Frequently Asked</span>
+      <h2 class="section-title reveal">Questions we get <span class="gradient-text">most often</span></h2>
+    </div>
+    <div class="ind-faq">
+      <details class="reveal"><summary>How much does AI automation cost for a law firm?</summary><p>Each project has a fixed price, quoted after a 30-minute call and before any work starts. The price depends on how many tools are connected and how many steps need a person to review them. You also pay for the automation platform itself, and our <a href="/guides/n8n-vs-make-vs-zapier.html">n8n, Make and Zapier price guide</a> shows what those plans cost.</p></details>
+      <details class="reveal"><summary>Can AI answer the phone for our firm?</summary><p>It can answer simple calls, take the caller&rsquo;s details and book a consult. Most firms start with missed calls and after-hours enquiries, and a person handles anything sensitive, such as a caller facing a deadline.</p></details>
+      <details class="reveal"><summary>Do we have to switch from Clio or MyCase?</summary><p>No. We connect the tools you already use through their APIs or their Zapier and Make apps. If a tool has neither, we work from email notifications or exports.</p></details>
+      <details class="reveal"><summary>Should we buy intake software like Lawmatics instead?</summary><p>Intake software is a good choice if you want one product and are happy to work its way. An agency makes more sense when your intake runs across several tools or has steps no single product covers. We can also build around intake software you already pay for.</p></details>
+      <details class="reveal"><summary>Will AI give legal advice to our prospects?</summary><p>No. The workflows ask questions, collect facts and book time with a lawyer. Any message that could read as advice goes to a lawyer for review first.</p></details>
+      <details class="reveal"><summary>How long does it take to go live?</summary><p>A single workflow, such as instant replies to new enquiries, is usually live within a week. Larger systems that connect several tools take longer, and you get a timeline before we start.</p></details>
     </div>
   </div>
 </section>
@@ -381,14 +587,22 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 <section class="section">
   <div class="container">
     <div class="center">
-      <span class="section-label reveal">Frequently Asked</span>
-      <h2 class="section-title reveal">Questions firms <span class="gradient-text">actually ask</span></h2>
+      <span class="section-label reveal">Keep Exploring</span>
+      <h2 class="section-title reveal">Related services and industries</h2>
     </div>
-    <div class="ind-faq">
-      <details class="reveal"><summary>Will an AI system replace our associates' judgment?</summary><p>No. The AI handles the repeatable parts, intake triage, document sorting, deadline tracking, so your attorneys spend their time on judgment calls, not paperwork.</p></details>
-      <details class="reveal"><summary>Can this work with our existing case management software?</summary><p>Yes. We build integrations against your existing systems, whether that's Clio, MyCase, or something custom, rather than asking you to switch platforms.</p></details>
-      <details class="reveal"><summary>How do you handle client confidentiality?</summary><p>Every system we build respects your existing access controls and data handling requirements. We scope this explicitly with you before any build starts.</p></details>
-      <details class="reveal"><summary>How long does a typical build take?</summary><p>Most firm intake or tracking automations are live in one to two weeks once we've scoped the workflow with you.</p></details>
+    <span class="svc-sub-label" style="margin-top:36px;">Services</span>
+    <div class="svc-related reveal">
+      <a href="/services/data-entry-automation.html">Data Entry Automation <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/services/repetitive-task-automation.html">Repetitive Task Automation <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/services/n8n-make-zapier-experts.html">n8n, Make &amp; Zapier Experts <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/guides/n8n-vs-make-vs-zapier.html">n8n vs Make vs Zapier Pricing <svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+    <span class="svc-sub-label">Industries</span>
+    <div class="svc-related reveal">
+      <a href="/industries/consultants.html">Consultants <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/industries/financial-services.html">Accounting &amp; Finance <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/industries/real-estate.html">Real Estate <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/industries/">All Industries <svg class="icon"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -396,10 +610,11 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 <section class="section cta-section">
   <div class="cta-bg"></div>
   <div class="container">
-    <h2 class="section-title reveal" style="max-width:600px;margin:0 auto 16px;">Ready to get <span class="gradient-text">billing hours</span> back?</h2>
-    <p class="section-sub reveal" style="margin:0 auto 36px;text-align:center;">Book a 30-minute call. We'll map your intake and case workflow and tell you exactly where automation fits.</p>
+    <h2 class="section-title reveal" style="max-width:680px;margin:0 auto 16px;">Answer every new enquiry <span class="gradient-text">within minutes</span></h2>
+    <p class="section-sub reveal" style="margin:0 auto 36px;text-align:center;">Book a 30-minute call and we&rsquo;ll map your intake from first contact to signed engagement letter, or run the free automation audit first.</p>
     <div class="reveal" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
       <a href="https://calendly.com/tahaiftikhar1991/30min" target="_blank" rel="noopener" class="btn-primary" style="font-size:16px;padding:18px 42px;">Book Your Strategy Call <svg class="icon" style="width:15px;height:15px;stroke:#fff"><use href="#i-arrow"/></svg></a>
+      <a href="/audit" class="btn-outline">Free Automation Audit</a>
     </div>
   </div>
 </section>

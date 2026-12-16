@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Automation for Marketing Agencies | MinCac</title>
-<meta name="description" content="MinCac builds AI systems for marketing agencies: automated client reporting, onboarding automation, and internal AI copilots. Software only.">
+<meta name="description" content="MinCac builds AI automation for marketing agencies. Client reports build themselves, onboarding runs from one form and leads get a reply in minutes.">
 <link rel="canonical" href="https://mincac.com/industries/marketing-agencies.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MinCac">
 <meta property="og:title" content="AI Automation for Marketing Agencies | MinCac">
-<meta property="og:description" content="MinCac builds AI systems for marketing agencies: automated client reporting, onboarding automation, and internal AI copilots. Software only.">
+<meta property="og:description" content="MinCac builds AI automation for marketing agencies. Client reports build themselves, onboarding runs from one form and leads get a reply in minutes.">
 <meta property="og:url" content="https://mincac.com/industries/marketing-agencies.html">
 <meta property="og:image" content="https://mincac.com/img/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -164,11 +164,98 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 /* Services dropdown: single column */
 .nav-dropdown-panel.svc-panel { grid-template-columns: 1fr; width: 280px; }
 @media (max-width: 860px) { .nav-dropdown-panel.svc-panel { width: 100%; } }
+
+.section.alt { background: var(--bg-primary); }
+.svc-crumbs { font-family: var(--font-mono); font-size: 11.5px; color: var(--hero-text-muted); margin-bottom: 20px; }
+.svc-crumbs a { color: var(--hero-text-secondary); text-decoration: none; }
+.svc-crumbs a:hover { color: var(--hero-text-primary); }
+.svc-crumbs .sep { margin: 0 8px; }
+.ind-cap-card h3 { font-family: var(--font-heading); font-size: 17px; font-weight: 600; margin-bottom: 10px; }
+.ind-cap-card p a, .svc-proof-list a, .ind-faq p a { color: var(--purple); text-decoration: underline; text-underline-offset: 3px; }
+a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
+.svc-hub-grid { grid-template-columns: repeat(2, 1fr); }
+.svc-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; color: var(--purple); font-size: 13.5px; font-weight: 600; }
+.svc-more .icon { width: 14px; height: 14px; }
+.btn-outline { display: inline-flex; align-items: center; gap: 10px; padding: 18px 36px; background: transparent; border: 1px solid var(--border); border-radius: 100px; color: var(--text-primary); font-size: 16px; text-decoration: none; transition: border-color 0.3s; }
+.btn-outline:hover { border-color: var(--border-hover); }
+.svc-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 44px; }
+.svc-step { padding: 30px 26px; border: 1px solid var(--border); border-radius: 18px; background: var(--bg-card); }
+.svc-step-num { font-family: var(--font-mono); font-size: 12px; letter-spacing: 2px; color: var(--teal-ink); display: block; margin-bottom: 14px; }
+.svc-step h3 { font-family: var(--font-heading); font-size: 17px; font-weight: 600; margin-bottom: 10px; }
+.svc-step p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.65; }
+.svc-proof-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 44px; align-items: center; margin-top: 44px; }
+.svc-proof-img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--border); }
+.svc-proof-list { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+.svc-proof-list li { padding: 22px 24px; background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--teal); border-radius: 14px; font-size: 14.5px; line-height: 1.75; color: var(--text-secondary); }
+.svc-sub-label { display: block; text-align: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); margin-top: 52px; }
+.svc-tools { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }
+.svc-tools li { padding: 8px 16px; border: 1px solid var(--border); border-radius: 100px; background: var(--bg-card); font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary); }
+.svc-table-wrap { max-width: 920px; margin: 44px auto 0; overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; }
+.svc-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; }
+.svc-table th, .svc-table td { padding: 16px 18px; text-align: left; vertical-align: top; line-height: 1.55; border-bottom: 1px solid var(--border); }
+.svc-table thead th { font-family: var(--font-heading); font-size: 15px; background: var(--bg-card); }
+.svc-table tbody th { width: 20%; font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); }
+.svc-table td { color: var(--text-secondary); }
+.svc-table tbody tr:last-child th, .svc-table tbody tr:last-child td { border-bottom: none; }
+.svc-table-note { max-width: 920px; margin: 14px auto 0; text-align: center; font-size: 12.5px; color: var(--text-muted); }
+.svc-related { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 18px; }
+.svc-related a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 20px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg-card); color: var(--text-primary); text-decoration: none; font-size: 14.5px; font-weight: 500; transition: border-color 0.2s; }
+.svc-related a:hover { border-color: var(--border-hover); }
+.svc-related .icon { width: 16px; height: 16px; color: var(--purple); }
+@media (max-width: 900px) { .svc-proof-grid { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .svc-steps, .svc-hub-grid { grid-template-columns: 1fr; } }
+
+/* Industry pages */
+.ind-updated { display: block; margin-top: 22px; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 1px; color: var(--text-muted); }
+.svc-steps.four { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 860px) { .svc-steps.four { grid-template-columns: 1fr; } }
+.ind-rules { max-width: 760px; margin: 36px auto 0; }
+.ind-rules p { font-size: 15.5px; line-height: 1.8; color: var(--text-secondary); margin-top: 16px; }
+.ind-rules p:first-child { margin-top: 0; }
+.ind-rules a, .svc-table a, .hero-sub a { color: var(--teal-ink); text-decoration: underline; text-underline-offset: 3px; }
+.ind-cap-card h3 a { color: inherit; text-decoration: none; }
+.ind-cap-card h3 a:hover { color: var(--teal-ink); }
+.ind-card-more { display: inline-block; margin-top: 12px; font-size: 13px; color: var(--teal-ink); text-decoration: none; }
 </style>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://mincac.com/industries/marketing-agencies.html#webpage",
+   "url": "https://mincac.com/industries/marketing-agencies.html",
+   "name": "AI Automation for Marketing Agencies | MinCac",
+   "description": "MinCac builds AI automation for marketing agencies. Client reports build themselves, onboarding runs from one form and leads get a reply in minutes.",
+   "dateModified": "2026-12-16",
+   "about": {
+    "@id": "https://mincac.com/industries/marketing-agencies.html#service"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://mincac.com/#organization",
+    "name": "MinCac",
+    "url": "https://mincac.com/"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://mincac.com/industries/marketing-agencies.html#service",
+   "name": "AI automation for marketing agencies",
+   "serviceType": "AI automation",
+   "url": "https://mincac.com/industries/marketing-agencies.html",
+   "description": "MinCac builds AI automation for marketing, advertising and creative agencies. Client reports pull their own numbers, new clients are onboarded from a single form, and inbound leads get a reply and a booked call within minutes. We build on n8n, Make and Zapier and connect HubSpot, GoHighLevel, ClickUp, Looker Studio and the ad platforms you already use. Every project has a fixed price, and most single workflows go live in about a week.",
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://mincac.com/#organization",
+    "name": "MinCac",
+    "url": "https://mincac.com/"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Marketing, advertising and creative agencies"
+   }
+  },
   {
    "@type": "BreadcrumbList",
    "itemListElement": [
@@ -181,6 +268,12 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
     {
      "@type": "ListItem",
      "position": 2,
+     "name": "Industries",
+     "item": "https://mincac.com/industries/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
      "name": "Marketing Agencies",
      "item": "https://mincac.com/industries/marketing-agencies.html"
     }
@@ -191,34 +284,50 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Will this replace our account managers?",
+     "name": "How much does AI automation cost for a marketing agency?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No, it takes the manual reporting and admin off their plate so they spend more time on strategy and client relationships."
+      "text": "Each project has a fixed price, quoted after a 30-minute call and before any work starts. The price depends on how many tools are connected and how many steps need a person to review them. You also pay for the automation platform itself, and our n8n, Make and Zapier price guide shows what those plans cost."
      }
     },
     {
      "@type": "Question",
-     "name": "Can this work with the ad platforms and tools we already use?",
+     "name": "Can you build automations for our clients?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, we build integrations against your existing stack, whatever platforms your clients run on."
+      "text": "Yes. Agencies bring us in to build lead follow-up, CRM syncs and reporting for their clients. We can work alongside your team or hand the finished workflows over to you."
      }
     },
     {
      "@type": "Question",
-     "name": "Can each client get their own branded dashboard?",
+     "name": "Does this work with GoHighLevel?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, that's a common ask, we can build client-facing views alongside your internal ones."
+      "text": "Yes. GoHighLevel has its own workflow builder, and we connect it to things it doesn’t cover well, like custom reporting, data from other CRMs or AI steps, through its API and webhooks."
      }
     },
     {
      "@type": "Question",
-     "name": "How long does a typical build take?",
+     "name": "Do we need Looker Studio for reporting?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Most agency reporting or onboarding automations are live in one to two weeks once we've scoped your stack."
+      "text": "No. Looker Studio is free and works well, but reports can also go to Google Sheets, a PDF by email or the reporting tool you already use."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens when a platform changes its API?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Error alerts catch a failed step the same day. Maintenance is available on a monthly plan, which covers fixes when a platform changes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does it take to go live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A single workflow, such as automated client reports, is usually live within a week. Larger systems that connect several tools take longer, and you get a timeline before we start."
      }
     }
    ]
@@ -257,7 +366,7 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
       <li class="has-dropdown" id="servicesDropdown">
         <span class="dropdown-trigger">Services <svg class="icon chevron" style="width:11px;height:11px;"><use href="#i-arrow" style="transform:rotate(90deg);transform-origin:center"/></svg></span>
         <div class="nav-dropdown-panel svc-panel">
-          <a href="/services/repetitive-task-automation.html">Repetitive Task Automation</a>
+          <a href="/services/repetitive-task-automation.html" class="current">Repetitive Task Automation</a>
           <a href="/services/data-entry-automation.html">Data Entry Automation</a>
           <a href="/services/reporting-automation.html">Reporting Automation</a>
           <a href="/services/n8n-make-zapier-experts.html">n8n, Make &amp; Zapier Experts</a>
@@ -267,19 +376,21 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
       <li class="has-dropdown" id="industriesDropdown">
         <span class="dropdown-trigger">Industries <svg class="icon chevron" style="width:11px;height:11px;"><use href="#i-arrow" style="transform:rotate(90deg);transform-origin:center"/></svg></span>
         <div class="nav-dropdown-panel">
-          <a href="clinics.html">Clinics</a>
-          <a href="law-firms.html">Law Firms</a>
-          <a href="e-commerce.html">E-Commerce</a>
-          <a href="marketing-agencies.html" class="current">Marketing Agencies</a>
-          <a href="construction.html">Construction</a>
-          <a href="b2b-saas.html">B2B SaaS</a>
-          <a href="real-estate.html">Real Estate</a>
-          <a href="consultants.html">Consultants</a>
-          <a href="manufacturing.html">Manufacturing</a>
-          <a href="field-services.html">Field Services</a>
-          <a href="distribution-logistics.html">Distribution &amp; Logistics</a>
-          <a href="financial-services.html">Financial Services</a>
-          <a href="pe-portfolio.html">PE Portfolio Companies</a>
+          <a href="/industries/clinics.html">Clinics &amp; Dental</a>
+          <a href="/industries/law-firms.html">Law Firms</a>
+          <a href="/industries/roofing.html">Roofing</a>
+          <a href="/industries/field-services.html">HVAC &amp; Field Services</a>
+          <a href="/industries/construction.html">Construction</a>
+          <a href="/industries/real-estate.html">Real Estate</a>
+          <a href="/industries/e-commerce.html">E-Commerce</a>
+          <a href="/industries/marketing-agencies.html" class="current">Marketing Agencies</a>
+          <a href="/industries/b2b-saas.html">B2B SaaS</a>
+          <a href="/industries/consultants.html">Consultants</a>
+          <a href="/industries/financial-services.html">Accounting &amp; Finance</a>
+          <a href="/industries/manufacturing.html">Manufacturing</a>
+          <a href="/industries/distribution-logistics.html">Distribution &amp; Logistics</a>
+          <a href="/industries/pe-portfolio.html">PE Portfolio Companies</a>
+          <a href="/industries/">All Industries</a>
         </div>
       </li>
       <li><a href="/#team">Team</a></li>
@@ -298,13 +409,15 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
   <div class="hero-bg"></div>
   <div class="hero-dots"></div>
   <div class="container hero-content">
-    <div class="hero-badge reveal"><span class="dot"></span>AI for Marketing Agencies &middot; Software Only</div>
-    <h1 class="reveal">Agencies that stop <span class="highlight">rebuilding the same report.</span></h1>
-    <p class="hero-sub reveal">Client reporting, onboarding, and status updates eat the hours that should go to strategy. We build the systems that handle the repeatable parts of running an agency.</p>
+    <nav class="svc-crumbs reveal" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/industries/">Industries</a><span class="sep">/</span>Marketing Agencies</nav>
+    <div class="hero-badge reveal"><span class="dot"></span>Marketing Agencies &middot; Reporting, Onboarding, Lead Follow-Up</div>
+    <h1 class="reveal">AI automation for marketing agencies <span class="highlight">that gives account managers their week back.</span></h1>
+    <p class="hero-sub reveal">MinCac builds AI automation for marketing, advertising and creative agencies. Client reports pull their own numbers, new clients are onboarded from a single form, and inbound leads get a reply and a booked call within minutes. We build on n8n, Make and Zapier and connect HubSpot, GoHighLevel, ClickUp, Looker Studio and the ad platforms you already use. Every project has a fixed price, and most single workflows go live in about a week.</p>
     <div class="hero-ctas reveal">
       <a href="https://calendly.com/tahaiftikhar1991/30min" target="_blank" rel="noopener" class="btn-primary">Book a Call <svg class="icon" style="width:15px;height:15px;stroke:#fff"><use href="#i-arrow"/></svg></a>
-      <a href="#ind-caps" class="btn-glass">See What We Build</a>
+      <a href="/audit" class="btn-glass">Get a Free Automation Audit</a>
     </div>
+    <span class="ind-updated reveal">Updated 16 December 2026</span>
   </div>
 </section>
 
@@ -313,67 +426,160 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
     <div class="problem-grid">
       <div>
         <span class="section-label reveal">The Problem</span>
-        <h2 class="section-title reveal">Your best people are <span class="gradient-text">stuck building decks</span>, not strategy</h2>
-        <p class="section-sub reveal">Every hour spent pulling numbers into a slide is an hour not spent on the work clients actually pay for.</p>
+        <h2 class="section-title reveal">Agency margins leak <span class="gradient-text">into admin</span></h2>
+        <p class="section-sub reveal">Hours spent on reports and setup are hours nobody bills for.</p>
       </div>
       <ul class="problem-list">
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-dashboard"/></svg></span><span>Client reports get manually assembled from five different ad platforms every single month.</span></li>
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-doc"/></svg></span><span>New client onboarding means the same intake questions and account-access requests, copy-pasted every time.</span></li>
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-workflow"/></svg></span><span>Status updates and deliverable check-ins happen over email threads that nobody can find later.</span></li>
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-clock"/></svg></span><span>A full day, or more, each month disappears into reporting instead of client work.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-clock"/></svg></span><span>Account managers rebuild the same client reports every month from platform exports.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-doc"/></svg></span><span>Onboarding a new client means creating folders, tasks, logins and channels by hand.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-workflow"/></svg></span><span>Inbound leads wait until someone checks the inbox between client calls.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-warning"/></svg></span><span>Time tracking, invoicing and scope creep get reconciled at month end.</span></li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="section" id="ind-caps">
+<section class="section" id="what-we-automate">
   <div class="container">
     <div class="center">
-      <span class="section-label reveal">What We'd Build</span>
-      <h2 class="section-title reveal">Three systems, zero more manual decks</h2>
-      <p class="section-sub reveal" style="margin:0 auto;">All software, all remote, nothing that requires anyone on-site.</p>
+      <span class="section-label reveal">What We Automate</span>
+      <h2 class="section-title reveal">What we automate for marketing agencies</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">Each of these is a single workflow that can go live on its own.</p>
     </div>
     <div class="ind-cap-grid">
       <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-dashboard"/></svg></div>
-        <h4>Automated Client Reporting</h4>
-        <p>Live dashboards pulling from every ad platform and analytics tool your clients use, updated automatically instead of rebuilt by hand every month.</p>
+        <h3>Client reporting</h3>
+        <p>Data from Meta, Google Ads, GA4, HubSpot and other sources flows into one Looker Studio or Google Sheets report per client, refreshed on its own. An AI model can draft the monthly summary for the account manager to edit. See <a href="/services/reporting-automation.html">reporting automation</a>.</p>
       </div>
       <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-workflow"/></svg></div>
-        <h4>Client Onboarding Automation</h4>
-        <p>Automated intake forms, account-access requests, and kickoff workflows that fire the moment a new client signs, no more copy-pasted checklists.</p>
+        <h3>Client onboarding</h3>
+        <p>One intake form creates the client&rsquo;s project in ClickUp or Asana, folders in Google Drive, a Slack channel, access requests and a welcome email.</p>
+      </div>
+      <div class="ind-cap-card reveal">
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-clock"/></svg></div>
+        <h3>Lead response for your own pipeline</h3>
+        <p>Website and referral leads get a reply and a booking link within minutes, and land in HubSpot or GoHighLevel with source and service tagged.</p>
       </div>
       <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-chip"/></svg></div>
-        <h4>Internal AI Copilots</h4>
-        <p>AI agents trained on your SOPs and past campaigns that draft first-pass reports, briefs, and client updates for your team to review and send.</p>
+        <h3>Lead handling for your clients&rsquo; campaigns</h3>
+        <p>We build lead follow-up, DM responders and CRM syncs for the campaigns you run, so leads from your clients&rsquo; ads get answered fast.</p>
+      </div>
+      <div class="ind-cap-card reveal">
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-doc"/></svg></div>
+        <h3>Content and approval workflows</h3>
+        <p>Drafts move from writer to reviewer to client with reminders at each step, and approved posts are scheduled automatically.</p>
+      </div>
+      <div class="ind-cap-card reveal">
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-eye"/></svg></div>
+        <h3>Time, scope and invoicing checks</h3>
+        <p>Tracked hours are compared with each retainer every week, so over-servicing shows up before the invoice goes out.</p>
       </div>
     </div>
   </div>
 </section>
 
-<div class="stat-bar">
-  <div class="ind-stats-note">Illustrative example, not a specific client result</div>
+<section class="section alt" id="how-it-works">
   <div class="container">
-    <div class="stat-bar-inner">
-      <div class="stat-bar-item reveal"><span class="stat-bar-num">Automated</span><span class="stat-bar-label">Monthly Client Reporting</span></div>
-      <div class="stat-bar-item reveal"><span class="stat-bar-num">Same-Day</span><span class="stat-bar-label">Client Onboarding</span></div>
-      <div class="stat-bar-item reveal"><span class="stat-bar-num">Hours Back</span><span class="stat-bar-label">Per Account Manager, Per Month</span></div>
+    <div class="center">
+      <span class="section-label reveal">Step by Step</span>
+      <h2 class="section-title reveal">How automated client reporting works, step by step</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">Reporting is where most agencies start, because it repeats every month for every client.</p>
+    </div>
+    <div class="svc-steps four">
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 01</span>
+        <h3>Connect the sources</h3>
+        <p>Each client&rsquo;s ad accounts, analytics and CRM are connected once, with read-only access where the platform allows it.</p>
+      </div>
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 02</span>
+        <h3>Pull on schedule</h3>
+        <p>Every week or month the workflow pulls the numbers into a shared data sheet, with the same definitions for every client.</p>
+      </div>
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 03</span>
+        <h3>Build the report</h3>
+        <p>A Looker Studio or Sheets report for each client updates from that data, in your agency&rsquo;s template and branding.</p>
+      </div>
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 04</span>
+        <h3>Draft the summary</h3>
+        <p>An AI model drafts the what-happened and what&rsquo;s-next section from the numbers. The account manager edits it and sends it.</p>
+      </div>
     </div>
   </div>
-</div>
+</section>
 
-<section class="section ind-scenario">
+<section class="section" id="rules">
   <div class="container">
-    <div class="center" style="margin-bottom:20px;">
-      <span class="section-label reveal">Example Scenario</span>
-      <h2 class="section-title reveal" style="max-width:640px;margin-left:auto;margin-right:auto;">What this could look like <span class="gradient-text">in practice</span></h2>
+    <div class="center">
+      <span class="section-label reveal">Getting It Right</span>
+      <h2 class="section-title reveal">Client access, data ownership and AI drafts</h2>
     </div>
-    <div class="ind-scenario-box reveal">
-      <span class="ind-scenario-label">Illustrative, not an actual client</span>
-      <p>Picture an agency running paid campaigns across three platforms for a dozen clients. Instead of an account manager exporting numbers into a deck every month, a live dashboard pulls from every platform automatically and refreshes on its own.</p>
-      <p style="margin-top:14px;">The account manager's monthly reporting day becomes a five-minute review instead of an afternoon of copy-pasting.</p>
+    <div class="ind-rules reveal">
+      <p>Client data stays in accounts the client or your agency owns. We use read-only access where platforms allow it and keep a list of every connection, so access can be removed cleanly when a client leaves.</p>
+      <p>AI summaries are drafts. Numbers come straight from the platforms, and the account manager decides what the client reads.</p>
+      <p>Every workflow is documented, so your team can see what runs, when it runs and what to do if a step fails.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="first-project">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Cost and Timeline</span>
+      <h2 class="section-title reveal">What a first project looks like</h2>
+    </div>
+    <div class="svc-table-wrap reveal">
+      <table class="svc-table">
+        <tbody>
+          <tr><th>First workflow</th><td>Automated monthly client reports with an AI-drafted summary</td></tr>
+          <tr><th>Connects</th><td>Meta Ads, Google Ads, GA4, HubSpot, Looker Studio, Google Sheets, Slack</td></tr>
+          <tr><th>Time to go live</th><td>About a week for a single workflow. Larger systems get a timeline before we start.</td></tr>
+          <tr><th>Price</th><td>Fixed, quoted after a 30-minute call and before any work starts.</td></tr>
+          <tr><th>Running cost</th><td>Your n8n, Make or Zapier plan plus any AI usage. See the <a href="/guides/n8n-vs-make-vs-zapier.html">price guide</a>.</td></tr>
+          <tr><th>You own</th><td>The workflows, in your accounts, with a written guide and error alerts.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="proof">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Real Work</span>
+      <h2 class="section-title reveal">Projects built from <span class="gradient-text">the same pieces</span></h2>
+    </div>
+    <div class="svc-proof-grid">
+      <img src="/img/linkedin-automation-workflow.webp" width="900" height="460" alt="LinkedIn to HubSpot workflow built in n8n" class="svc-proof-img reveal" loading="lazy">
+      <ul class="svc-proof-list">
+        <li class="reveal">A B2B sales team was copying every LinkedIn conversation into HubSpot by hand. We connected HeyReach, Clay and n8n so new conversations and contact details flow into HubSpot on their own. It removed 14 hours a week of manual entry.</li>
+        <li class="reveal">For an Instagram-led business, an n8n and ManyChat auto-responder now answers DMs and logs every lead. It saved 8 hours a week of replying by hand.</li>
+        <li class="reveal">For Propora we built automated profitability reporting that combines Shopify, Meta Ads and DailyFulfill data into one source of truth, so profit no longer gets worked out by hand.</li>
+      </ul>
+    </div>
+    <span class="svc-sub-label">Tools we connect</span>
+    <ul class="svc-tools reveal"><li>HubSpot</li><li>GoHighLevel</li><li>ClickUp</li><li>Asana</li><li>Looker Studio</li><li>Meta Ads</li><li>Google Ads</li><li>GA4</li><li>Slack</li><li>n8n</li><li>Make</li><li>Zapier</li></ul>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Frequently Asked</span>
+      <h2 class="section-title reveal">Questions we get <span class="gradient-text">most often</span></h2>
+    </div>
+    <div class="ind-faq">
+      <details class="reveal"><summary>How much does AI automation cost for a marketing agency?</summary><p>Each project has a fixed price, quoted after a 30-minute call and before any work starts. The price depends on how many tools are connected and how many steps need a person to review them. You also pay for the automation platform itself, and our <a href="/guides/n8n-vs-make-vs-zapier.html">n8n, Make and Zapier price guide</a> shows what those plans cost.</p></details>
+      <details class="reveal"><summary>Can you build automations for our clients?</summary><p>Yes. Agencies bring us in to build lead follow-up, CRM syncs and reporting for their clients. We can work alongside your team or hand the finished workflows over to you.</p></details>
+      <details class="reveal"><summary>Does this work with GoHighLevel?</summary><p>Yes. GoHighLevel has its own workflow builder, and we connect it to things it doesn&rsquo;t cover well, like custom reporting, data from other CRMs or AI steps, through its API and webhooks.</p></details>
+      <details class="reveal"><summary>Do we need Looker Studio for reporting?</summary><p>No. Looker Studio is free and works well, but reports can also go to Google Sheets, a PDF by email or the reporting tool you already use.</p></details>
+      <details class="reveal"><summary>What happens when a platform changes its API?</summary><p>Error alerts catch a failed step the same day. Maintenance is available on a monthly plan, which covers fixes when a platform changes.</p></details>
+      <details class="reveal"><summary>How long does it take to go live?</summary><p>A single workflow, such as automated client reports, is usually live within a week. Larger systems that connect several tools take longer, and you get a timeline before we start.</p></details>
     </div>
   </div>
 </section>
@@ -381,14 +587,22 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 <section class="section">
   <div class="container">
     <div class="center">
-      <span class="section-label reveal">Frequently Asked</span>
-      <h2 class="section-title reveal">Questions agencies <span class="gradient-text">actually ask</span></h2>
+      <span class="section-label reveal">Keep Exploring</span>
+      <h2 class="section-title reveal">Related services and industries</h2>
     </div>
-    <div class="ind-faq">
-      <details class="reveal"><summary>Will this replace our account managers?</summary><p>No, it takes the manual reporting and admin off their plate so they spend more time on strategy and client relationships.</p></details>
-      <details class="reveal"><summary>Can this work with the ad platforms and tools we already use?</summary><p>Yes, we build integrations against your existing stack, whatever platforms your clients run on.</p></details>
-      <details class="reveal"><summary>Can each client get their own branded dashboard?</summary><p>Yes, that's a common ask, we can build client-facing views alongside your internal ones.</p></details>
-      <details class="reveal"><summary>How long does a typical build take?</summary><p>Most agency reporting or onboarding automations are live in one to two weeks once we've scoped your stack.</p></details>
+    <span class="svc-sub-label" style="margin-top:36px;">Services</span>
+    <div class="svc-related reveal">
+      <a href="/services/reporting-automation.html">Reporting Automation <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/services/n8n-make-zapier-experts.html">n8n, Make &amp; Zapier Experts <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/services/repetitive-task-automation.html">Repetitive Task Automation <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/guides/n8n-vs-make-vs-zapier.html">n8n vs Make vs Zapier Pricing <svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+    <span class="svc-sub-label">Industries</span>
+    <div class="svc-related reveal">
+      <a href="/industries/e-commerce.html">E-Commerce <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/industries/b2b-saas.html">B2B SaaS <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/industries/consultants.html">Consultants <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/industries/">All Industries <svg class="icon"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -396,10 +610,11 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 <section class="section cta-section">
   <div class="cta-bg"></div>
   <div class="container">
-    <h2 class="section-title reveal" style="max-width:600px;margin:0 auto 16px;">Ready to get a <span class="gradient-text">reporting day</span> back?</h2>
-    <p class="section-sub reveal" style="margin:0 auto 36px;text-align:center;">Book a 30-minute call. We'll map your reporting and onboarding workflow and show you exactly where automation fits.</p>
+    <h2 class="section-title reveal" style="max-width:680px;margin:0 auto 16px;">Stop rebuilding <span class="gradient-text">the same client reports</span></h2>
+    <p class="section-sub reveal" style="margin:0 auto 36px;text-align:center;">Book a 30-minute call and we&rsquo;ll map your reporting and onboarding, or run the free automation audit first.</p>
     <div class="reveal" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
       <a href="https://calendly.com/tahaiftikhar1991/30min" target="_blank" rel="noopener" class="btn-primary" style="font-size:16px;padding:18px 42px;">Book Your Strategy Call <svg class="icon" style="width:15px;height:15px;stroke:#fff"><use href="#i-arrow"/></svg></a>
+      <a href="/audit" class="btn-outline">Free Automation Audit</a>
     </div>
   </div>
 </section>

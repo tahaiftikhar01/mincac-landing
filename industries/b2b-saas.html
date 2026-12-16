@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Automation for B2B SaaS | MinCac</title>
-<meta name="description" content="MinCac builds AI systems for B2B SaaS companies: onboarding automation, real-time churn dashboards, and AI support copilots. Software only.">
+<title>AI Automation for B2B SaaS Companies | MinCac</title>
+<meta name="description" content="MinCac builds AI automation for B2B SaaS teams. Usage-based onboarding, product data in your CRM, churn alerts and revenue reporting. Fixed price.">
 <link rel="canonical" href="https://mincac.com/industries/b2b-saas.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MinCac">
-<meta property="og:title" content="AI Automation for B2B SaaS | MinCac">
-<meta property="og:description" content="MinCac builds AI systems for B2B SaaS companies: onboarding automation, real-time churn dashboards, and AI support copilots. Software only.">
+<meta property="og:title" content="AI Automation for B2B SaaS Companies | MinCac">
+<meta property="og:description" content="MinCac builds AI automation for B2B SaaS teams. Usage-based onboarding, product data in your CRM, churn alerts and revenue reporting. Fixed price.">
 <meta property="og:url" content="https://mincac.com/industries/b2b-saas.html">
 <meta property="og:image" content="https://mincac.com/img/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -164,11 +164,98 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 /* Services dropdown: single column */
 .nav-dropdown-panel.svc-panel { grid-template-columns: 1fr; width: 280px; }
 @media (max-width: 860px) { .nav-dropdown-panel.svc-panel { width: 100%; } }
+
+.section.alt { background: var(--bg-primary); }
+.svc-crumbs { font-family: var(--font-mono); font-size: 11.5px; color: var(--hero-text-muted); margin-bottom: 20px; }
+.svc-crumbs a { color: var(--hero-text-secondary); text-decoration: none; }
+.svc-crumbs a:hover { color: var(--hero-text-primary); }
+.svc-crumbs .sep { margin: 0 8px; }
+.ind-cap-card h3 { font-family: var(--font-heading); font-size: 17px; font-weight: 600; margin-bottom: 10px; }
+.ind-cap-card p a, .svc-proof-list a, .ind-faq p a { color: var(--purple); text-decoration: underline; text-underline-offset: 3px; }
+a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
+.svc-hub-grid { grid-template-columns: repeat(2, 1fr); }
+.svc-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; color: var(--purple); font-size: 13.5px; font-weight: 600; }
+.svc-more .icon { width: 14px; height: 14px; }
+.btn-outline { display: inline-flex; align-items: center; gap: 10px; padding: 18px 36px; background: transparent; border: 1px solid var(--border); border-radius: 100px; color: var(--text-primary); font-size: 16px; text-decoration: none; transition: border-color 0.3s; }
+.btn-outline:hover { border-color: var(--border-hover); }
+.svc-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 44px; }
+.svc-step { padding: 30px 26px; border: 1px solid var(--border); border-radius: 18px; background: var(--bg-card); }
+.svc-step-num { font-family: var(--font-mono); font-size: 12px; letter-spacing: 2px; color: var(--teal-ink); display: block; margin-bottom: 14px; }
+.svc-step h3 { font-family: var(--font-heading); font-size: 17px; font-weight: 600; margin-bottom: 10px; }
+.svc-step p { font-size: 13.5px; color: var(--text-secondary); line-height: 1.65; }
+.svc-proof-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 44px; align-items: center; margin-top: 44px; }
+.svc-proof-img { width: 100%; height: auto; display: block; border-radius: 16px; border: 1px solid var(--border); }
+.svc-proof-list { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+.svc-proof-list li { padding: 22px 24px; background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--teal); border-radius: 14px; font-size: 14.5px; line-height: 1.75; color: var(--text-secondary); }
+.svc-sub-label { display: block; text-align: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); margin-top: 52px; }
+.svc-tools { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }
+.svc-tools li { padding: 8px 16px; border: 1px solid var(--border); border-radius: 100px; background: var(--bg-card); font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary); }
+.svc-table-wrap { max-width: 920px; margin: 44px auto 0; overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; }
+.svc-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; }
+.svc-table th, .svc-table td { padding: 16px 18px; text-align: left; vertical-align: top; line-height: 1.55; border-bottom: 1px solid var(--border); }
+.svc-table thead th { font-family: var(--font-heading); font-size: 15px; background: var(--bg-card); }
+.svc-table tbody th { width: 20%; font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); }
+.svc-table td { color: var(--text-secondary); }
+.svc-table tbody tr:last-child th, .svc-table tbody tr:last-child td { border-bottom: none; }
+.svc-table-note { max-width: 920px; margin: 14px auto 0; text-align: center; font-size: 12.5px; color: var(--text-muted); }
+.svc-related { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 18px; }
+.svc-related a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 20px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg-card); color: var(--text-primary); text-decoration: none; font-size: 14.5px; font-weight: 500; transition: border-color 0.2s; }
+.svc-related a:hover { border-color: var(--border-hover); }
+.svc-related .icon { width: 16px; height: 16px; color: var(--purple); }
+@media (max-width: 900px) { .svc-proof-grid { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .svc-steps, .svc-hub-grid { grid-template-columns: 1fr; } }
+
+/* Industry pages */
+.ind-updated { display: block; margin-top: 22px; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 1px; color: var(--text-muted); }
+.svc-steps.four { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 860px) { .svc-steps.four { grid-template-columns: 1fr; } }
+.ind-rules { max-width: 760px; margin: 36px auto 0; }
+.ind-rules p { font-size: 15.5px; line-height: 1.8; color: var(--text-secondary); margin-top: 16px; }
+.ind-rules p:first-child { margin-top: 0; }
+.ind-rules a, .svc-table a, .hero-sub a { color: var(--teal-ink); text-decoration: underline; text-underline-offset: 3px; }
+.ind-cap-card h3 a { color: inherit; text-decoration: none; }
+.ind-cap-card h3 a:hover { color: var(--teal-ink); }
+.ind-card-more { display: inline-block; margin-top: 12px; font-size: 13px; color: var(--teal-ink); text-decoration: none; }
 </style>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://mincac.com/industries/b2b-saas.html#webpage",
+   "url": "https://mincac.com/industries/b2b-saas.html",
+   "name": "AI Automation for B2B SaaS Companies | MinCac",
+   "description": "MinCac builds AI automation for B2B SaaS teams. Usage-based onboarding, product data in your CRM, churn alerts and revenue reporting. Fixed price.",
+   "dateModified": "2026-12-16",
+   "about": {
+    "@id": "https://mincac.com/industries/b2b-saas.html#service"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://mincac.com/#organization",
+    "name": "MinCac",
+    "url": "https://mincac.com/"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://mincac.com/industries/b2b-saas.html#service",
+   "name": "AI automation for B2B SaaS companies",
+   "serviceType": "AI automation",
+   "url": "https://mincac.com/industries/b2b-saas.html",
+   "description": "MinCac builds AI automation for B2B SaaS companies with small sales, success and ops teams. Trial sign-ups get follow-up based on what they actually do in the product, usage data reaches your CRM, at-risk accounts raise an alert well before renewal, and revenue reports build themselves. We connect HubSpot, Salesforce, Stripe, Intercom, Slack and your product data with n8n, Make or Zapier. Every project has a fixed price, and most single workflows go live in about a week.",
+   "provider": {
+    "@type": "Organization",
+    "@id": "https://mincac.com/#organization",
+    "name": "MinCac",
+    "url": "https://mincac.com/"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "B2B SaaS companies"
+   }
+  },
   {
    "@type": "BreadcrumbList",
    "itemListElement": [
@@ -181,6 +268,12 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
     {
      "@type": "ListItem",
      "position": 2,
+     "name": "Industries",
+     "item": "https://mincac.com/industries/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
      "name": "B2B SaaS",
      "item": "https://mincac.com/industries/b2b-saas.html"
     }
@@ -191,34 +284,50 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Can this integrate with our existing product analytics and CRM?",
+     "name": "How much does AI automation cost for a B2B SaaS company?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, we build on top of the tools you already use, Mixpanel, Amplitude, HubSpot, Salesforce, or a custom stack."
+      "text": "Each project has a fixed price, quoted after a 30-minute call and before any work starts. The price depends on how many tools are connected and how many steps need a person to review them. You also pay for the automation platform itself, and our n8n, Make and Zapier price guide shows what those plans cost."
      }
     },
     {
      "@type": "Question",
-     "name": "Will this replace our CS team?",
+     "name": "Do you need access to our production database?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No, it surfaces the signal earlier so your team can act on it, the relationship work still happens with a human."
+      "text": "Read-only access to a replica or an analytics tool is usually enough. Many teams send events from Segment, PostHog or their data warehouse instead, so the workflow never touches production."
      }
     },
     {
      "@type": "Question",
-     "name": "Can onboarding flows be customized per plan or segment?",
+     "name": "Why not have our engineers build this?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, that's the point, flows adapt based on real usage and account attributes, not a one-size-fits-all sequence."
+      "text": "They can. An agency makes sense when engineering time is better spent on the product, and when sales or success teams need to change the workflows often in a visual tool."
      }
     },
     {
      "@type": "Question",
-     "name": "How long does a typical build take?",
+     "name": "Can AI handle support tickets?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Most onboarding or health-score builds are live in one to two weeks once we've scoped your data sources."
+      "text": "It can tag tickets, find similar past answers and draft replies from your docs. A person handles bug reports, billing disputes and anything about security."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work with HubSpot and Salesforce?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, both have full APIs. Usage data is written to custom properties or fields, so it shows up in the views and reports your team already uses."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does it take to go live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A single workflow, such as churn risk alerts, is usually live within a week. Larger systems that connect several tools take longer, and you get a timeline before we start."
      }
     }
    ]
@@ -257,7 +366,7 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
       <li class="has-dropdown" id="servicesDropdown">
         <span class="dropdown-trigger">Services <svg class="icon chevron" style="width:11px;height:11px;"><use href="#i-arrow" style="transform:rotate(90deg);transform-origin:center"/></svg></span>
         <div class="nav-dropdown-panel svc-panel">
-          <a href="/services/repetitive-task-automation.html">Repetitive Task Automation</a>
+          <a href="/services/repetitive-task-automation.html" class="current">Repetitive Task Automation</a>
           <a href="/services/data-entry-automation.html">Data Entry Automation</a>
           <a href="/services/reporting-automation.html">Reporting Automation</a>
           <a href="/services/n8n-make-zapier-experts.html">n8n, Make &amp; Zapier Experts</a>
@@ -267,19 +376,21 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
       <li class="has-dropdown" id="industriesDropdown">
         <span class="dropdown-trigger">Industries <svg class="icon chevron" style="width:11px;height:11px;"><use href="#i-arrow" style="transform:rotate(90deg);transform-origin:center"/></svg></span>
         <div class="nav-dropdown-panel">
-          <a href="clinics.html">Clinics</a>
-          <a href="law-firms.html">Law Firms</a>
-          <a href="e-commerce.html">E-Commerce</a>
-          <a href="marketing-agencies.html">Marketing Agencies</a>
-          <a href="construction.html">Construction</a>
-          <a href="b2b-saas.html" class="current">B2B SaaS</a>
-          <a href="real-estate.html">Real Estate</a>
-          <a href="consultants.html">Consultants</a>
-          <a href="manufacturing.html">Manufacturing</a>
-          <a href="field-services.html">Field Services</a>
-          <a href="distribution-logistics.html">Distribution &amp; Logistics</a>
-          <a href="financial-services.html">Financial Services</a>
-          <a href="pe-portfolio.html">PE Portfolio Companies</a>
+          <a href="/industries/clinics.html">Clinics &amp; Dental</a>
+          <a href="/industries/law-firms.html">Law Firms</a>
+          <a href="/industries/roofing.html">Roofing</a>
+          <a href="/industries/field-services.html">HVAC &amp; Field Services</a>
+          <a href="/industries/construction.html">Construction</a>
+          <a href="/industries/real-estate.html">Real Estate</a>
+          <a href="/industries/e-commerce.html">E-Commerce</a>
+          <a href="/industries/marketing-agencies.html">Marketing Agencies</a>
+          <a href="/industries/b2b-saas.html" class="current">B2B SaaS</a>
+          <a href="/industries/consultants.html">Consultants</a>
+          <a href="/industries/financial-services.html">Accounting &amp; Finance</a>
+          <a href="/industries/manufacturing.html">Manufacturing</a>
+          <a href="/industries/distribution-logistics.html">Distribution &amp; Logistics</a>
+          <a href="/industries/pe-portfolio.html">PE Portfolio Companies</a>
+          <a href="/industries/">All Industries</a>
         </div>
       </li>
       <li><a href="/#team">Team</a></li>
@@ -298,13 +409,15 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
   <div class="hero-bg"></div>
   <div class="hero-dots"></div>
   <div class="container hero-content">
-    <div class="hero-badge reveal"><span class="dot"></span>AI for B2B SaaS &middot; Software Only</div>
-    <h1 class="reveal">Onboarding and churn signals that <span class="highlight">don&rsquo;t wait for a QBR.</span></h1>
-    <p class="hero-sub reveal">New users falling through the cracks and at-risk accounts going unnoticed both cost you revenue quietly. We build the systems that catch both in real time.</p>
+    <nav class="svc-crumbs reveal" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/industries/">Industries</a><span class="sep">/</span>B2B SaaS</nav>
+    <div class="hero-badge reveal"><span class="dot"></span>B2B SaaS &middot; Onboarding, Usage Signals, Churn Alerts</div>
+    <h1 class="reveal">AI automation for B2B SaaS companies <span class="highlight">that connects product data to revenue.</span></h1>
+    <p class="hero-sub reveal">MinCac builds AI automation for B2B SaaS companies with small sales, success and ops teams. Trial sign-ups get follow-up based on what they actually do in the product, usage data reaches your CRM, at-risk accounts raise an alert well before renewal, and revenue reports build themselves. We connect HubSpot, Salesforce, Stripe, Intercom, Slack and your product data with n8n, Make or Zapier. Every project has a fixed price, and most single workflows go live in about a week.</p>
     <div class="hero-ctas reveal">
       <a href="https://calendly.com/tahaiftikhar1991/30min" target="_blank" rel="noopener" class="btn-primary">Book a Call <svg class="icon" style="width:15px;height:15px;stroke:#fff"><use href="#i-arrow"/></svg></a>
-      <a href="#ind-caps" class="btn-glass">See What We Build</a>
+      <a href="/audit" class="btn-glass">Get a Free Automation Audit</a>
     </div>
+    <span class="ind-updated reveal">Updated 16 December 2026</span>
   </div>
 </section>
 
@@ -313,67 +426,160 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
     <div class="problem-grid">
       <div>
         <span class="section-label reveal">The Problem</span>
-        <h2 class="section-title reveal">Your CS team finds out <span class="gradient-text">too late</span></h2>
-        <p class="section-sub reveal">Every account that churns without a warning sign is a signal your team never saw.</p>
+        <h2 class="section-title reveal">Your product knows <span class="gradient-text">who is about to churn</span></h2>
+        <p class="section-sub reveal">Usage data sits in the product database, while the people who could act on it work in the CRM.</p>
       </div>
       <ul class="problem-list">
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-workflow"/></svg></span><span>New users get a generic onboarding email and are left to figure the product out on their own.</span></li>
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-warning"/></svg></span><span>Usage drops and support tickets pile up for weeks before anyone notices an account is at risk.</span></li>
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-dashboard"/></svg></span><span>Health scores, if they exist, sit in a spreadsheet nobody updates in real time.</span></li>
-        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-doc"/></svg></span><span>Renewal and upsell opportunities get missed because nobody was tracking the right signal.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-clock"/></svg></span><span>Trial users get the same email sequence whether they used the product or never logged in.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-doc"/></svg></span><span>Sales and success teams can&rsquo;t see product usage in HubSpot or Salesforce.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-workflow"/></svg></span><span>Failed payments and quiet accounts get noticed after the customer has already decided to leave.</span></li>
+        <li class="reveal"><span class="icon-wrap"><svg class="icon"><use href="#i-warning"/></svg></span><span>MRR, churn and pipeline reports are rebuilt from Stripe and CRM exports every month.</span></li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="section" id="ind-caps">
+<section class="section" id="what-we-automate">
   <div class="container">
     <div class="center">
-      <span class="section-label reveal">What We'd Build</span>
-      <h2 class="section-title reveal">Three systems, zero silent churn</h2>
-      <p class="section-sub reveal" style="margin:0 auto;">All software, all remote, nothing that requires anyone on-site.</p>
+      <span class="section-label reveal">What We Automate</span>
+      <h2 class="section-title reveal">What we automate for B2B SaaS</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">Each of these is a single workflow that can go live on its own.</p>
     </div>
     <div class="ind-cap-grid">
       <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-workflow"/></svg></div>
-        <h4>Onboarding Flow Automation</h4>
-        <p>Personalized, usage-triggered onboarding sequences that adapt to what a user actually does in-product, not a static drip campaign.</p>
+        <h3>Usage-based onboarding</h3>
+        <p>Onboarding emails and in-app messages change based on what each user has done, such as connecting an integration or inviting a teammate.</p>
       </div>
       <div class="ind-cap-card reveal">
-        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-dashboard"/></svg></div>
-        <h4>Real-Time Health &amp; Churn Dashboards</h4>
-        <p>Live account health scores built from your product usage, support, and billing data, so at-risk accounts surface automatically.</p>
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-eye"/></svg></div>
+        <h3>Product usage in your CRM</h3>
+        <p>Key usage events and account health scores sync to HubSpot or Salesforce, so reps see which trials are active and which customers are expanding.</p>
+      </div>
+      <div class="ind-cap-card reveal">
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-warning"/></svg></div>
+        <h3>Churn risk alerts</h3>
+        <p>Accounts with falling usage, failed payments or unhappy support tickets trigger a Slack alert to the account owner with the reason attached.</p>
+      </div>
+      <div class="ind-cap-card reveal">
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-clock"/></svg></div>
+        <h3>Lead routing and enrichment</h3>
+        <p>Sign-ups and demo requests are enriched with company data, scored and routed to the right rep within minutes.</p>
       </div>
       <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-chip"/></svg></div>
-        <h4>AI Support &amp; Success Copilots</h4>
-        <p>Agents trained on your docs and past tickets that handle first-response support and flag renewal or upsell signals to your CS team.</p>
+        <h3>Support triage with AI</h3>
+        <p>Support tickets are tagged by topic and urgency, bugs go to engineering with the details they need, and common questions get a drafted answer.</p>
+      </div>
+      <div class="ind-cap-card reveal">
+        <div class="cap-icon-wrap"><svg class="icon"><use href="#i-dashboard"/></svg></div>
+        <h3>Revenue and pipeline reporting</h3>
+        <p>MRR, churn, expansion and pipeline from Stripe and your CRM update in one dashboard every day. See <a href="/services/reporting-automation.html">reporting automation</a>.</p>
       </div>
     </div>
   </div>
 </section>
 
-<div class="stat-bar">
-  <div class="ind-stats-note">Illustrative example, not a specific client result</div>
+<section class="section alt" id="how-it-works">
   <div class="container">
-    <div class="stat-bar-inner">
-      <div class="stat-bar-item reveal"><span class="stat-bar-num">Real-Time</span><span class="stat-bar-label">Account Health Scoring</span></div>
-      <div class="stat-bar-item reveal"><span class="stat-bar-num">Automated</span><span class="stat-bar-label">Usage-Triggered Onboarding</span></div>
-      <div class="stat-bar-item reveal"><span class="stat-bar-num">Earlier</span><span class="stat-bar-label">Churn-Risk Detection</span></div>
+    <div class="center">
+      <span class="section-label reveal">Step by Step</span>
+      <h2 class="section-title reveal">How a churn risk alert works, step by step</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">Churn alerts make a good first project because the data usually exists already.</p>
+    </div>
+    <div class="svc-steps four">
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 01</span>
+        <h3>Collect the signals</h3>
+        <p>Each day the workflow reads logins and feature usage from your product database or analytics tool, payment status from Stripe and ticket history from your support tool.</p>
+      </div>
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 02</span>
+        <h3>Score each account</h3>
+        <p>Signals are combined into a simple health score using rules you agree, such as usage down by half over 30 days or two failed payments in a row.</p>
+      </div>
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 03</span>
+        <h3>Alert the owner</h3>
+        <p>When an account crosses the line, its owner gets a Slack message with the reasons and recent activity, and a task is created in the CRM.</p>
+      </div>
+      <div class="svc-step reveal">
+        <span class="svc-step-num">STEP 04</span>
+        <h3>Track the outcome</h3>
+        <p>Whether the account renewed or churned is logged, so the rules can be tuned on real results.</p>
+      </div>
     </div>
   </div>
-</div>
+</section>
 
-<section class="section ind-scenario">
+<section class="section" id="rules">
   <div class="container">
-    <div class="center" style="margin-bottom:20px;">
-      <span class="section-label reveal">Example Scenario</span>
-      <h2 class="section-title reveal" style="max-width:640px;margin-left:auto;margin-right:auto;">What this could look like <span class="gradient-text">in practice</span></h2>
+    <div class="center">
+      <span class="section-label reveal">Getting It Right</span>
+      <h2 class="section-title reveal">Product data, privacy and your stack</h2>
     </div>
-    <div class="ind-scenario-box reveal">
-      <span class="ind-scenario-label">Illustrative, not an actual client</span>
-      <p>Picture a SaaS company where a new signup used to get one generic welcome email and nothing else. A usage-triggered onboarding flow now adapts based on what that user actually clicks and does, and a live health score flags the account the moment usage drops.</p>
-      <p style="margin-top:14px;">The account that used to churn silently now gets a CS outreach before the renewal date, not after.</p>
+    <div class="ind-rules reveal">
+      <p>Only the events a workflow needs are copied out of your product, usually at account level. Personal data stays where it is unless a step needs it, which keeps your privacy policy and data processing agreements accurate.</p>
+      <p>If your customers send security questionnaires, the automation platform joins your vendor list. Self-hosted n8n keeps that list short, because the workflows run on your own infrastructure.</p>
+      <p>Everything is built in your accounts and documented, so your engineers can read, change or take over any workflow.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="first-project">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Cost and Timeline</span>
+      <h2 class="section-title reveal">What a first project looks like</h2>
+    </div>
+    <div class="svc-table-wrap reveal">
+      <table class="svc-table">
+        <tbody>
+          <tr><th>First workflow</th><td>Product usage and health scores synced to HubSpot or Salesforce, with churn alerts in Slack</td></tr>
+          <tr><th>Connects</th><td>Your product database or analytics, Stripe, HubSpot or Salesforce, Intercom, Slack</td></tr>
+          <tr><th>Time to go live</th><td>About a week for a single workflow. Larger systems get a timeline before we start.</td></tr>
+          <tr><th>Price</th><td>Fixed, quoted after a 30-minute call and before any work starts.</td></tr>
+          <tr><th>Running cost</th><td>Your n8n, Make or Zapier plan plus any AI usage. See the <a href="/guides/n8n-vs-make-vs-zapier.html">price guide</a>.</td></tr>
+          <tr><th>You own</th><td>The workflows, in your accounts, with a written guide and error alerts.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="proof">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Real Work</span>
+      <h2 class="section-title reveal">Projects built from <span class="gradient-text">the same pieces</span></h2>
+    </div>
+    <div class="svc-proof-grid">
+      <img src="/img/linkedin-automation-workflow.webp" width="900" height="460" alt="LinkedIn to HubSpot workflow built in n8n" class="svc-proof-img reveal" loading="lazy">
+      <ul class="svc-proof-list">
+        <li class="reveal">A B2B sales team was copying every LinkedIn conversation into HubSpot by hand. We connected HeyReach, Clay and n8n so new conversations and contact details flow into HubSpot on their own. It removed 14 hours a week of manual entry.</li>
+        <li class="reveal">Our own <a href="/audit">automation audit bot</a> is an AI agent that runs on n8n, self-hosted on Railway. It interviews a business owner about their week and returns a list of tasks worth automating.</li>
+        <li class="reveal">For an Instagram-led business, an n8n and ManyChat auto-responder now answers DMs and logs every lead. It saved 8 hours a week of replying by hand.</li>
+      </ul>
+    </div>
+    <span class="svc-sub-label">Tools we connect</span>
+    <ul class="svc-tools reveal"><li>HubSpot</li><li>Salesforce</li><li>Stripe</li><li>Intercom</li><li>Segment</li><li>PostHog</li><li>Slack</li><li>Postgres</li><li>n8n</li><li>Make</li><li>Zapier</li></ul>
+  </div>
+</section>
+
+<section class="section alt" id="faq">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Frequently Asked</span>
+      <h2 class="section-title reveal">Questions we get <span class="gradient-text">most often</span></h2>
+    </div>
+    <div class="ind-faq">
+      <details class="reveal"><summary>How much does AI automation cost for a B2B SaaS company?</summary><p>Each project has a fixed price, quoted after a 30-minute call and before any work starts. The price depends on how many tools are connected and how many steps need a person to review them. You also pay for the automation platform itself, and our <a href="/guides/n8n-vs-make-vs-zapier.html">n8n, Make and Zapier price guide</a> shows what those plans cost.</p></details>
+      <details class="reveal"><summary>Do you need access to our production database?</summary><p>Read-only access to a replica or an analytics tool is usually enough. Many teams send events from Segment, PostHog or their data warehouse instead, so the workflow never touches production.</p></details>
+      <details class="reveal"><summary>Why not have our engineers build this?</summary><p>They can. An agency makes sense when engineering time is better spent on the product, and when sales or success teams need to change the workflows often in a visual tool.</p></details>
+      <details class="reveal"><summary>Can AI handle support tickets?</summary><p>It can tag tickets, find similar past answers and draft replies from your docs. A person handles bug reports, billing disputes and anything about security.</p></details>
+      <details class="reveal"><summary>Does it work with HubSpot and Salesforce?</summary><p>Yes, both have full APIs. Usage data is written to custom properties or fields, so it shows up in the views and reports your team already uses.</p></details>
+      <details class="reveal"><summary>How long does it take to go live?</summary><p>A single workflow, such as churn risk alerts, is usually live within a week. Larger systems that connect several tools take longer, and you get a timeline before we start.</p></details>
     </div>
   </div>
 </section>
@@ -381,14 +587,22 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 <section class="section">
   <div class="container">
     <div class="center">
-      <span class="section-label reveal">Frequently Asked</span>
-      <h2 class="section-title reveal">Questions teams <span class="gradient-text">actually ask</span></h2>
+      <span class="section-label reveal">Keep Exploring</span>
+      <h2 class="section-title reveal">Related services and industries</h2>
     </div>
-    <div class="ind-faq">
-      <details class="reveal"><summary>Can this integrate with our existing product analytics and CRM?</summary><p>Yes, we build on top of the tools you already use, Mixpanel, Amplitude, HubSpot, Salesforce, or a custom stack.</p></details>
-      <details class="reveal"><summary>Will this replace our CS team?</summary><p>No, it surfaces the signal earlier so your team can act on it, the relationship work still happens with a human.</p></details>
-      <details class="reveal"><summary>Can onboarding flows be customized per plan or segment?</summary><p>Yes, that's the point, flows adapt based on real usage and account attributes, not a one-size-fits-all sequence.</p></details>
-      <details class="reveal"><summary>How long does a typical build take?</summary><p>Most onboarding or health-score builds are live in one to two weeks once we've scoped your data sources.</p></details>
+    <span class="svc-sub-label" style="margin-top:36px;">Services</span>
+    <div class="svc-related reveal">
+      <a href="/services/reporting-automation.html">Reporting Automation <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/services/n8n-make-zapier-experts.html">n8n, Make &amp; Zapier Experts <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/services/data-entry-automation.html">Data Entry Automation <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/guides/n8n-vs-make-vs-zapier.html">n8n vs Make vs Zapier Pricing <svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+    <span class="svc-sub-label">Industries</span>
+    <div class="svc-related reveal">
+      <a href="/industries/marketing-agencies.html">Marketing Agencies <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/industries/consultants.html">Consultants <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/industries/pe-portfolio.html">PE Portfolio Companies <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <a href="/industries/">All Industries <svg class="icon"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -396,10 +610,11 @@ body { font-family: var(--font-body); background: var(--bg-deep); color: var(--t
 <section class="section cta-section">
   <div class="cta-bg"></div>
   <div class="container">
-    <h2 class="section-title reveal" style="max-width:600px;margin:0 auto 16px;">Ready to catch churn <span class="gradient-text">before it happens</span>?</h2>
-    <p class="section-sub reveal" style="margin:0 auto 36px;text-align:center;">Book a 30-minute call. We'll map your onboarding and account-health workflow and show you where automation fits.</p>
+    <h2 class="section-title reveal" style="max-width:680px;margin:0 auto 16px;">Put product data <span class="gradient-text">where your revenue team works</span></h2>
+    <p class="section-sub reveal" style="margin:0 auto 36px;text-align:center;">Book a 30-minute call and we&rsquo;ll map which product signals should reach sales and success, or run the free automation audit first.</p>
     <div class="reveal" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
       <a href="https://calendly.com/tahaiftikhar1991/30min" target="_blank" rel="noopener" class="btn-primary" style="font-size:16px;padding:18px 42px;">Book Your Strategy Call <svg class="icon" style="width:15px;height:15px;stroke:#fff"><use href="#i-arrow"/></svg></a>
+      <a href="/audit" class="btn-outline">Free Automation Audit</a>
     </div>
   </div>
 </section>
