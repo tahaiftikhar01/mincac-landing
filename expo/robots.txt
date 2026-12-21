@@ -1,0 +1,3 @@
+# expo.mincac.com is a test page and stays out of search until demand is checked.
+User-agent: *
+Disallow:
