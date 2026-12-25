@@ -227,7 +227,7 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
    "url": "https://mincac.com/industries/manufacturing.html",
    "name": "Manufacturing Reporting Automation & AI Workflows | MinCac",
    "description": "MinCac builds manufacturing reporting automation and AI workflows for small and mid-size manufacturers. Production, quality and order data in one daily report.",
-   "dateModified": "2026-12-16",
+   "dateModified": "2026-12-25",
    "about": {
     "@id": "https://mincac.com/industries/manufacturing.html#service"
    },
@@ -241,10 +241,10 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
   {
    "@type": "Service",
    "@id": "https://mincac.com/industries/manufacturing.html#service",
-   "name": "AI automation for manufacturing",
+   "name": "Manufacturing reporting automation",
    "serviceType": "AI automation",
    "url": "https://mincac.com/industries/manufacturing.html",
-   "description": "MinCac builds AI automation and reporting automation for small and mid-size manufacturers. Output, scrap and downtime numbers from your ERP, MES and shift spreadsheets become one daily report, customer orders that arrive as PDFs are entered automatically, and quality issues get logged and routed to the right person. We connect NetSuite, Odoo, SAP Business One, Fishbowl, Katana, Excel and Power BI with n8n, Make or Zapier. Every project has a fixed price, and most single workflows go live in about a week.",
+   "description": "MinCac builds manufacturing reporting automation and AI workflows for small and mid-size manufacturers. Output, scrap and downtime numbers from your ERP, MES and shift spreadsheets become one daily report, customer orders that arrive as PDFs are entered automatically, and quality issues get logged and routed to the right person. We connect NetSuite, Odoo, SAP Business One, Fishbowl, Katana, Excel and Power BI with n8n, Make or Zapier. Every project has a fixed price, and most single workflows go live in about a week.",
    "provider": {
     "@type": "Organization",
     "@id": "https://mincac.com/#organization",
@@ -282,6 +282,22 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
   {
    "@type": "FAQPage",
    "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is manufacturing reporting automation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It’s a workflow that collects production, quality and order data from your ERP, MES and spreadsheets, checks it and builds the report on a schedule. Nobody exports files or combines shift sheets, and the same definitions are used every day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which production report should we automate first?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The one somebody rebuilds every day. For most plants that’s the daily production report with output, scrap and downtime by line and shift. Weekly quality summaries and on-time delivery usually follow, because they use much of the same data."
+     }
+    },
     {
      "@type": "Question",
      "name": "How much does manufacturing reporting automation cost?",
@@ -411,13 +427,13 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
   <div class="container hero-content">
     <nav class="svc-crumbs reveal" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/industries/">Industries</a><span class="sep">/</span>Manufacturing</nav>
     <div class="hero-badge reveal"><span class="dot"></span>Manufacturing &middot; Production Reports, Quality Logs, Orders</div>
-    <h1 class="reveal">AI automation for manufacturing <span class="highlight">and the reports you rebuild every week.</span></h1>
-    <p class="hero-sub reveal">MinCac builds AI automation and reporting automation for small and mid-size manufacturers. Output, scrap and downtime numbers from your ERP, MES and shift spreadsheets become one daily report, customer orders that arrive as PDFs are entered automatically, and quality issues get logged and routed to the right person. We connect NetSuite, Odoo, SAP Business One, Fishbowl, Katana, Excel and Power BI with n8n, Make or Zapier. Every project has a fixed price, and most single workflows go live in about a week.</p>
+    <h1 class="reveal">Manufacturing reporting automation <span class="highlight">that&rsquo;s ready before the morning meeting.</span></h1>
+    <p class="hero-sub reveal">MinCac builds manufacturing reporting automation and AI workflows for small and mid-size manufacturers. Output, scrap and downtime numbers from your ERP, MES and shift spreadsheets become one daily report, customer orders that arrive as PDFs are entered automatically, and quality issues get logged and routed to the right person. We connect NetSuite, Odoo, SAP Business One, Fishbowl, Katana, Excel and Power BI with n8n, Make or Zapier. Every project has a fixed price, and most single workflows go live in about a week.</p>
     <div class="hero-ctas reveal">
       <a href="https://calendly.com/tahaiftikhar1991/30min" target="_blank" rel="noopener" class="btn-primary">Book a Call <svg class="icon" style="width:15px;height:15px;stroke:#fff"><use href="#i-arrow"/></svg></a>
       <a href="/audit" class="btn-glass">Get a Free Automation Audit</a>
     </div>
-    <span class="ind-updated reveal">Updated 16 December 2026</span>
+    <span class="ind-updated reveal">Updated 25 December 2026</span>
   </div>
 </section>
 
@@ -502,13 +518,59 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
       <div class="svc-step reveal">
         <span class="svc-step-num">STEP 03</span>
         <h3>Build the report</h3>
-        <p>A Power BI, Looker Studio or Excel report updates with output, scrap, downtime and OEE by line and shift.</p>
+        <p>A Power BI, Excel or Looker Studio (now Data Studio) report updates with output, scrap, downtime and OEE by line and shift.</p>
       </div>
       <div class="svc-step reveal">
         <span class="svc-step-num">STEP 04</span>
         <h3>Send the highlights</h3>
         <p>Before the morning meeting, managers get a short summary of anything off target. An AI model can add a first note on likely causes for them to check.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="metrics">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">What to Track</span>
+      <h2 class="section-title reveal">What a daily production report should include</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">Six numbers cover most morning meetings. Start with the ones your team already argues about.</p>
+    </div>
+    <div class="svc-table-wrap reveal">
+      <table class="svc-table">
+        <thead><tr><th scope="col">Metric</th><th scope="col">How it&rsquo;s calculated</th><th scope="col">Where the data comes from</th><th scope="col">What it answers</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Output vs plan</th><td>Good units made divided by units planned for the shift</td><td>ERP work orders and shift sheets</td><td>Are we on schedule?</td></tr>
+          <tr><th scope="row">OEE</th><td>Availability &times; Performance &times; Quality, the <a href="https://www.oee.com/calculating-oee/" target="_blank" rel="noopener">standard formula</a></td><td>MES, machine data or shift sheets</td><td>How much planned time made good parts?</td></tr>
+          <tr><th scope="row">Downtime</th><td>Minutes stopped during planned production time, grouped by reason</td><td>Machine data or operator log</td><td>What stopped the line, and for how long?</td></tr>
+          <tr><th scope="row">Scrap rate</th><td>Scrapped units divided by total units produced</td><td>Quality log or ERP</td><td>Which product or shift is losing material?</td></tr>
+          <tr><th scope="row">First pass yield</th><td>Units right the first time, without rework, divided by units started</td><td>Quality log</td><td>How much work is being done twice?</td></tr>
+          <tr><th scope="row">On-time delivery</th><td>Orders shipped by the promised date divided by orders due</td><td>ERP or shipping system</td><td>Are customers getting what we promised?</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="svc-table-note">If your team already calculates one of these a different way, the report keeps your version.</p>
+  </div>
+</section>
+
+<section class="section alt" id="compare">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Your Options</span>
+      <h2 class="section-title reveal">Shift spreadsheets, automated reports or a new MES</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">Many plants automate the reports on their current systems before deciding on an MES.</p>
+    </div>
+    <div class="svc-table-wrap reveal">
+      <table class="svc-table">
+        <thead><tr><td></td><th scope="col">Shift spreadsheets</th><th scope="col">Automated reports on current systems</th><th scope="col">A new MES</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Suits</th><td>One line and one shift</td><td>Plants with an ERP or shift sheets and someone combining them by hand</td><td>Plants that need live tracking and control on the floor</td></tr>
+          <tr><th scope="row">Who enters data</th><td>Supervisors type it, then someone combines it</td><td>Supervisors keep their sheet or the MES export, and the rest runs on its own</td><td>Operators and machines record it directly</td></tr>
+          <tr><th scope="row">Getting started</th><td>Already in place</td><td>About a week for one report</td><td>A full implementation project</td></tr>
+          <tr><th scope="row">What you pay</th><td>Staff time every day</td><td>A fixed build price, then tool running costs</td><td>Licences, setup and often hardware</td></tr>
+          <tr><th scope="row">What changes on the floor</th><td>Nothing</td><td>Very little</td><td>How operators record their work</td></tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
@@ -574,6 +636,8 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
       <h2 class="section-title reveal">Questions we get <span class="gradient-text">most often</span></h2>
     </div>
     <div class="ind-faq">
+      <details class="reveal"><summary>What is manufacturing reporting automation?</summary><p>It&rsquo;s a workflow that collects production, quality and order data from your ERP, MES and spreadsheets, checks it and builds the report on a schedule. Nobody exports files or combines shift sheets, and the same definitions are used every day.</p></details>
+      <details class="reveal"><summary>Which production report should we automate first?</summary><p>The one somebody rebuilds every day. For most plants that&rsquo;s the daily production report with output, scrap and downtime by line and shift. Weekly quality summaries and on-time delivery usually follow, because they use much of the same data.</p></details>
       <details class="reveal"><summary>How much does manufacturing reporting automation cost?</summary><p>Each project has a fixed price, quoted after a 30-minute call and before any work starts. The price depends on how many tools are connected and how many steps need a person to review them. You also pay for the automation platform itself, and our <a href="/guides/n8n-vs-make-vs-zapier.html">n8n, Make and Zapier price guide</a> shows what those plans cost.</p></details>
       <details class="reveal"><summary>Do we need to replace our ERP?</summary><p>No. We work with the ERP you have through its API, database exports or scheduled reports. Many small manufacturers run spreadsheets alongside the ERP, and we work with those too.</p></details>
       <details class="reveal"><summary>Can AI read customer purchase orders?</summary><p>Yes. AI reads PDF and email POs in each customer&rsquo;s format and pulls out part numbers, quantities, prices and dates. Every order is checked against your price list and flagged for review if something doesn&rsquo;t match.</p></details>
