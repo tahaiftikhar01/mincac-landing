@@ -227,7 +227,7 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
    "url": "https://mincac.com/industries/pe-portfolio.html",
    "name": "Portfolio Reporting Automation for Private Equity | MinCac",
    "description": "MinCac builds portfolio reporting automation for private equity firms and portfolio companies. Monthly KPI packs collected, checked and rolled up on their own.",
-   "dateModified": "2026-12-16",
+   "dateModified": "2026-12-25",
    "about": {
     "@id": "https://mincac.com/industries/pe-portfolio.html#service"
    },
@@ -244,7 +244,7 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
    "name": "Portfolio reporting automation for private equity",
    "serviceType": "AI automation",
    "url": "https://mincac.com/industries/pe-portfolio.html",
-   "description": "MinCac builds portfolio reporting automation for private equity firms, family offices and their portfolio companies. Monthly financials and KPIs are requested, collected, checked and mapped to one standard format, then rolled up into a portfolio dashboard. We connect QuickBooks, Xero, NetSuite, Excel, SharePoint and Power BI with n8n, Make or Zapier. Every project has a fixed price, and most single workflows go live in about a week.",
+   "description": "MinCac builds portfolio reporting automation for private equity firms, family offices and their portfolio companies. Each month the workflow requests financials and KPIs from every company, checks what comes back, maps it to your standard format and updates one private equity dashboard. We connect QuickBooks, Xero, NetSuite, Excel, SharePoint and Power BI with n8n, Make or Zapier. Every project has a fixed price, and most single workflows go live in about a week.",
    "provider": {
     "@type": "Organization",
     "@id": "https://mincac.com/#organization",
@@ -282,6 +282,30 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
   {
    "@type": "FAQPage",
    "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is portfolio reporting automation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It’s software doing the repeat work behind a portfolio report. It asks each company for its numbers, checks them, converts them to one set of KPI definitions and updates the dashboard and board pack. People still review the flags, decide what the numbers mean and sign off the report."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which AI tools track KPIs across PE portfolio companies?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They fall into three groups. Portfolio monitoring platforms such as Chronograph and iLEVEL store the data and report on it. Document AI tools pull figures out of PDFs and spreadsheets. Workflow tools such as n8n and Make connect collection, mapping, checks and your own dashboard. MinCac builds with the third group and adds AI steps for reading packs and drafting commentary."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can quarterly reports and LP updates be automated too?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Quarterly tables and charts come from the same monthly data, so they’re filled in once the quarter’s last month is approved. An AI model can draft the commentary for each company, and your team edits it before anything goes to LPs."
+     }
+    },
     {
      "@type": "Question",
      "name": "How much does portfolio reporting automation cost?",
@@ -412,12 +436,12 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
     <nav class="svc-crumbs reveal" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/industries/">Industries</a><span class="sep">/</span>PE Portfolio Companies</nav>
     <div class="hero-badge reveal"><span class="dot"></span>Private Equity &middot; Portfolio Reporting, KPI Rollups</div>
     <h1 class="reveal">Portfolio reporting automation for private equity <span class="highlight">without the monthly spreadsheet chase.</span></h1>
-    <p class="hero-sub reveal">MinCac builds portfolio reporting automation for private equity firms, family offices and their portfolio companies. Monthly financials and KPIs are requested, collected, checked and mapped to one standard format, then rolled up into a portfolio dashboard. We connect QuickBooks, Xero, NetSuite, Excel, SharePoint and Power BI with n8n, Make or Zapier. Every project has a fixed price, and most single workflows go live in about a week.</p>
+    <p class="hero-sub reveal">MinCac builds portfolio reporting automation for private equity firms, family offices and their portfolio companies. Each month the workflow requests financials and KPIs from every company, checks what comes back, maps it to your standard format and updates one private equity dashboard. We connect QuickBooks, Xero, NetSuite, Excel, SharePoint and Power BI with n8n, Make or Zapier. Every project has a fixed price, and most single workflows go live in about a week.</p>
     <div class="hero-ctas reveal">
       <a href="https://calendly.com/tahaiftikhar1991/30min" target="_blank" rel="noopener" class="btn-primary">Book a Call <svg class="icon" style="width:15px;height:15px;stroke:#fff"><use href="#i-arrow"/></svg></a>
       <a href="/audit" class="btn-glass">Get a Free Automation Audit</a>
     </div>
-    <span class="ind-updated reveal">Updated 16 December 2026</span>
+    <span class="ind-updated reveal">Updated 25 December 2026</span>
   </div>
 </section>
 
@@ -464,8 +488,8 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
       </div>
       <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-dashboard"/></svg></div>
-        <h3>Portfolio dashboard</h3>
-        <p>Revenue, EBITDA, cash and operating KPIs roll up into one Power BI or Looker Studio dashboard, by company and across the portfolio. See <a href="/services/reporting-automation.html">reporting automation</a>.</p>
+        <h3>Private equity KPI dashboard</h3>
+        <p>Revenue, EBITDA, cash and operating KPIs roll up into one Power BI or Looker Studio (now Data Studio) dashboard, by company and across the portfolio. See <a href="/services/reporting-automation.html">reporting automation</a>.</p>
       </div>
       <div class="ind-cap-card reveal">
         <div class="cap-icon-wrap"><svg class="icon"><use href="#i-eye"/></svg></div>
@@ -513,6 +537,53 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
   </div>
 </section>
 
+<section class="section" id="metrics">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">What to Track</span>
+      <h2 class="section-title reveal">Portfolio company KPIs to track automatically</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">A sensible starting set. Your own list and definitions are agreed with the deal team before anything gets built.</p>
+    </div>
+    <div class="svc-table-wrap reveal">
+      <table class="svc-table">
+        <thead><tr><th scope="col">KPI</th><th scope="col">How it&rsquo;s calculated</th><th scope="col">Where the data comes from</th><th scope="col">How often</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Revenue vs budget</th><td>Actual revenue minus budgeted revenue, shown as a percentage of budget</td><td>Accounting system and the approved budget file</td><td>Monthly</td></tr>
+          <tr><th scope="row">Adjusted EBITDA</th><td>EBITDA plus or minus the one-off items your team has agreed to exclude</td><td>Accounting system and an adjustments schedule</td><td>Monthly</td></tr>
+          <tr><th scope="row">Cash runway</th><td>Month-end cash divided by average monthly net cash burn, for companies that are burning cash</td><td>Bank feed or accounting system</td><td>Monthly, or weekly when cash is tight</td></tr>
+          <tr><th scope="row">Leverage</th><td>Total debt minus cash, divided by EBITDA for the last 12 months</td><td>Balance sheet and loan schedule</td><td>Quarterly, or as often as the lender asks</td></tr>
+          <tr><th scope="row">Days sales outstanding</th><td>Accounts receivable divided by revenue, multiplied by the days in the period</td><td>Receivables ledger</td><td>Monthly</td></tr>
+          <tr><th scope="row">Operating KPIs</th><td>Set per company, such as net revenue retention for software or on-time delivery for a distributor</td><td>CRM, billing system or ERP</td><td>Monthly</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="svc-table-note">Covenant ratios follow the wording in each loan agreement, so those formulas are set up company by company.</p>
+  </div>
+</section>
+
+<section class="section alt" id="compare">
+  <div class="container">
+    <div class="center">
+      <span class="section-label reveal">Your Options</span>
+      <h2 class="section-title reveal">Spreadsheets, automated reporting or a monitoring platform</h2>
+      <p class="section-sub reveal" style="margin:0 auto;">All three can produce a good portfolio report. They suit different sizes of firm.</p>
+    </div>
+    <div class="svc-table-wrap reveal">
+      <table class="svc-table">
+        <thead><tr><td></td><th scope="col">Spreadsheets and email</th><th scope="col">Automated workflow and Power BI</th><th scope="col">Portfolio monitoring platform</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Suits</th><td>A few companies with a simple pack</td><td>Small and mid-size firms, independent sponsors and family offices that want to keep their own format</td><td>Firms that also want valuations and LP reporting in one system</td></tr>
+          <tr><th scope="row">Collecting data</th><td>An analyst emails each company and follows up</td><td>Requests, reminders and file intake run on a schedule</td><td>Companies or analysts submit through the platform</td></tr>
+          <tr><th scope="row">Adding a KPI</th><td>Edit every template</td><td>Update one mapping table</td><td>Depends on the platform and your contract</td></tr>
+          <tr><th scope="row">Tracing a number</th><td>Depends on how careful the analyst was</td><td>Every figure links back to its source file</td><td>Usually built in</td></tr>
+          <tr><th scope="row">What you pay</th><td>Staff time every month</td><td>A fixed build price, then tool running costs</td><td>An ongoing licence, quoted by the vendor</td></tr>
+          <tr><th scope="row">Where it lives</th><td>Your drive</td><td>Your own accounts</td><td>The vendor&rsquo;s system</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="rules">
   <div class="container">
     <div class="center">
@@ -523,6 +594,7 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
       <p>Portfolio company financials are confidential. Files stay in your SharePoint, Google Drive or data room, access is limited to named people, and AI steps use models that don&rsquo;t train on your data.</p>
       <p>Every number in the dashboard can be traced back to the file it came from and the mapping applied to it. That trail matters when a board, a lender or an auditor asks where a figure came from.</p>
       <p>Mappings and definitions are agreed with your team and written down. The automation applies them the same way every month, and any change is recorded.</p>
+      <p>If you report to LPs, ILPA&rsquo;s <a href="https://ilpa.org/industry-guidance/templates-standards-model-documents/ilpa-templates-hub/ilpa-reporting-template/" target="_blank" rel="noopener">updated Reporting Template</a> is meant to replace the 2016 version for funds still in their investment period during Q1 2026 and for funds that started on or after 1 January 2026. We can map your data into that layout, and your finance team or fund administrator signs off the final report.</p>
     </div>
   </div>
 </section>
@@ -574,6 +646,9 @@ a.ind-cap-card { display: block; text-decoration: none; color: inherit; }
       <h2 class="section-title reveal">Questions we get <span class="gradient-text">most often</span></h2>
     </div>
     <div class="ind-faq">
+      <details class="reveal"><summary>What is portfolio reporting automation?</summary><p>It&rsquo;s software doing the repeat work behind a portfolio report. It asks each company for its numbers, checks them, converts them to one set of KPI definitions and updates the dashboard and board pack. People still review the flags, decide what the numbers mean and sign off the report.</p></details>
+      <details class="reveal"><summary>Which AI tools track KPIs across PE portfolio companies?</summary><p>They fall into three groups. Portfolio monitoring platforms such as Chronograph and iLEVEL store the data and report on it. Document AI tools pull figures out of PDFs and spreadsheets. Workflow tools such as n8n and Make connect collection, mapping, checks and your own dashboard. MinCac builds with the third group and adds AI steps for reading packs and drafting commentary.</p></details>
+      <details class="reveal"><summary>Can quarterly reports and LP updates be automated too?</summary><p>Yes. Quarterly tables and charts come from the same monthly data, so they&rsquo;re filled in once the quarter&rsquo;s last month is approved. An AI model can draft the commentary for each company, and your team edits it before anything goes to LPs.</p></details>
       <details class="reveal"><summary>How much does portfolio reporting automation cost?</summary><p>Each project has a fixed price, quoted after a 30-minute call and before any work starts. The price depends on how many tools are connected and how many steps need a person to review them. You also pay for the automation platform itself, and our <a href="/guides/n8n-vs-make-vs-zapier.html">n8n, Make and Zapier price guide</a> shows what those plans cost.</p></details>
       <details class="reveal"><summary>Should we buy portfolio monitoring software instead?</summary><p>Platforms like iLEVEL or Chronograph suit firms that want a full system and have the budget for one. Smaller firms and independent sponsors often get most of the value from automated collection, mapping and a Power BI dashboard they own.</p></details>
       <details class="reveal"><summary>Do portfolio companies need to change how they report?</summary><p>No. They can keep sending their own packs, and the mapping step translates each company&rsquo;s format into your standard one.</p></details>
